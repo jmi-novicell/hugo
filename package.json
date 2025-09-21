@@ -1,0 +1,58 @@
+{
+	"name": "flowbite-pro-marketing-ui-pages",
+	"version": "1.1.0",
+	"description": "Marketing UI Tailwind CSS code part of the Pro version of Flowbite",
+	"license": "https://flowbite.com/license",
+	"style": "dist/flowbite.css",
+	"main": "static/_bundles/js/app.bundle.js",
+	"homepage": "https://flowbite.com/pro/",
+	"contributors": [
+		"Zoltán Szőgyényi <zoltan@themesberg.com>",
+		"Robert Tanislav <robert@themesberg.com>"
+	],
+	"scripts": {
+		"tokens": "node scripts/merge-tokens.mjs && node scripts/normalize-tokens.mjs",
+		"icons": "node scripts/build-icons.mjs",
+		"icons:watch": "chokidar 'src/icons/**/*.svg' -c 'npm run icons'",
+		"start": "npm run tokens && npm run icons && run-p start:dev:* icons:watch",
+		"start:dev:hugo": "hugo server -D --watch",
+		"start:dev:webpack": "webpack --mode=development --watch",
+		"build": "cross-env NODE_ENV=production run-s tokens build:icons build:images build:webpack build:hugo",
+		"build:icons": "node scripts/build-icons.mjs",
+		"build:images": "node scripts/sync-images.mjs",
+		"build:webpack": "webpack --mode production",
+		"build:hugo": "hugo --config config.yml,config.production.yml"
+	},
+	"devDependencies": {
+		"@tailwindcss/postcss": "^4.1.11",
+		"autoprefixer": "^10.4.21",
+		"chokidar-cli": "^3.0.0",
+		"copy-webpack-plugin": "^13.0.0",
+		"cross-env": "^7.0.3",
+		"css-loader": "^7.1.2",
+		"css-minimizer-webpack-plugin": "^3.1.1",
+		"fast-glob": "^3.3.3",
+		"file-loader": "^6.2.0",
+		"mini-css-extract-plugin": "^2.4.2",
+		"npm-run-all": "^4.1.5",
+		"postcss": "^8.5.1",
+		"postcss-import": "^16.1.1",
+		"postcss-loader": "^8.1.1",
+		"postcss-preset-env": "^10.2.4",
+		"postcss-replace": "^2.0.1",
+		"source-map-loader": "^3.0.0",
+		"style-loader": "^3.3.0",
+		"svgo": "^4.0.0",
+		"svgstore": "^3.0.1",
+		"tailwindcss": "^4.0.1",
+		"webpack": "^5.58.2",
+		"webpack-cli": "^4.9.0",
+		"webpack-dev-server": "^5.2.2",
+		"yarn": "^1.22.17"
+	},
+	"dependencies": {
+		"@popperjs/core": "^2.10.2",
+		"flowbite": "^3.1.1",
+		"flowbite-typography": "^1.0.3"
+	}
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="350" viewBox="0 0 600 350" role="img" aria-label="Footer (dark)">
+  <g fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round">
+    <rect x="30" y="30" width="540" height="290" rx="16"></rect>
+    <line x1="60" y1="80" x2="130" y2="80"></line>
+    <line x1="60" y1="105" x2="200" y2="105"></line>
+    <line x1="60" y1="125" x2="180" y2="125"></line>
+    <line x1="60" y1="145" x2="190" y2="145"></line>
+    <line x1="240" y1="80" x2="300" y2="80"></line>
+    <line x1="240" y1="105" x2="340" y2="105"></line>
+    <line x1="240" y1="125" x2="320" y2="125"></line>
+    <line x1="240" y1="145" x2="330" y2="145"></line>
+    <line x1="400" y1="80" x2="490" y2="80"></line>
+    <line x1="400" y1="105" x2="520" y2="105"></line>
+    <line x1="400" y1="125" x2="520" y2="125"></line>
+    <line x1="400" y1="145" x2="500" y2="145"></line>
+    <rect x="40" y="250" width="520" height="40" rx="10"></rect>
+  </g>
+</svg>

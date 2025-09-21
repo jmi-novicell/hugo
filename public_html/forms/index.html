@@ -1,0 +1,1755 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Campos de formulario, estados, ayudas y patrones comunes">
+<meta name="author" content="Flowbite">
+<meta name="generator" content="Hugo 0.145.0">
+
+<title>Forms</title>
+
+<link rel="canonical" href="https://front.fatroibericas.sg-host.com/forms/">
+
+
+
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://front.fatroibericas.sg-host.com/fonts/roboto/Roboto-Regular.5bc5dde1114d0d76cbe87399b3f224648a0e11a162e57cf997e44be265fa6e05.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://front.fatroibericas.sg-host.com/fonts/roboto/Roboto-Medium.4138cc19f16835bf4ea54961a3570015b7fa972b45273fa8a66e61b0bbca6c3b.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://front.fatroibericas.sg-host.com/fonts/roboto/Roboto-Bold.d999e5234fd7e06ebfe9fa312d909f3c2df556bbaea25b0b27ddb7fc91ac9713.woff2">
+
+<link rel="stylesheet" href="https://front.fatroibericas.sg-host.com/css/tokens.min.a39d66b5c58f5fe463cbf5aa6ec901f288b238fbb8b13be9ad5b871b0f846bc4.css">
+
+<link rel="stylesheet" href="https://front.fatroibericas.sg-host.com/css/fonts.min.8d0866fa9fc94553b3d14c29c36049fed5e27c3c9bacc49b24a1635bbf3e7beb.css">
+
+
+<link rel="stylesheet" href="https://front.fatroibericas.sg-host.com/_bundles/css/app.css">
+
+<link rel="apple-touch-icon" sizes="180x180" href="https://front.fatroibericas.sg-host.com/images/logos/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://front.fatroibericas.sg-host.com/images/logos/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://front.fatroibericas.sg-host.com/images/logos/favicon/favicon-16x16.png">
+<link rel="icon" type="image/png" href="https://front.fatroibericas.sg-host.com/images/logos/favicon/favicon.ico">
+<link rel="manifest" href="https://front.fatroibericas.sg-host.com/images/logos/favicon/site.webmanifest">
+<link rel="mask-icon" href="https://front.fatroibericas.sg-host.com/images/logos/favicon/safari-pinned-tab.svg" color="#5bbad5">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="theme-color" content="#ffffff">
+<!-- Twitter -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@">
+<meta name="twitter:creator" content="@">
+<meta name="twitter:title" content="Forms">
+<meta name="twitter:description" content="Campos de formulario, estados, ayudas y patrones comunes">
+<meta name="twitter:image" content="https://front.fatroibericas.sg-host.com/marketing-ui/demo/images/og-image.jpg">
+
+<!-- Facebook -->
+<meta property="og:url" content="https://front.fatroibericas.sg-host.com/forms/">
+<meta property="og:title" content="Forms">
+<meta property="og:description" content="Campos de formulario, estados, ayudas y patrones comunes">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://front.fatroibericas.sg-host.com/marketing-ui/demo/images/og-image.jpg">
+<meta property="og:image:type" content="image/png">
+
+
+
+
+</head>
+
+
+<body class="bg-gray-50 dark:bg-gray-800">
+  
+
+
+  
+
+  
+
+
+   
+       
+
+<section class="bg-gray-800">
+    <div class="container mx-auto px-4 py-2.5">
+        <div class="flex flex-col md:flex-row items-center justify-between">
+            <div class="flex items-center gap-2 w-full justify-center">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                <p class="text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos. <a href="#" class="text-primary-500">Lorem ipsum dolor sit.</a></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+   
+   <header class="shadow-md">
+    <div class="top-header"></div>
+    <nav class="bg-gray-100 border-gray-200">
+        <div class="flex flex-wrap justify-between items-center mx-auto max-w-screen-xl px-4 md:px-6 py-2.5">
+            <div class="flex flex-col md:flex-row items-center w-2xl">
+    <a href="https://front.fatroibericas.sg-host.com/" class="flex items-center">
+        <img src="https://front.fatroibericas.sg-host.com/images/logos/logo-fatro.svg" class="mr-3 w-[92px] h-[62px]" alt="Fatro Logo" />
+    </a>
+    <form class="flex flex-1 mb-4 mt-4 md:mt-0 lg:mb-0 w-full">
+        <button id="dropdown-button" data-dropdown-toggle="dropdown" class="inline-flex flex-shrink-0 z-10 items-center py-3 px-4 text-sm font-medium text-center text-gray-600 border-figma border-gray-200 border-r-0 rounded-l-lg cursor-pointer" type="button">
+            <svg class="w-4 h-4 mr-2" aria-hidden="true">
+                <use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#grid"></use>
+            </svg>
+            Todas las especies
+            <svg class="w-4 h-4 ml-2" aria-hidden="true">
+                <use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#angle-down"></use>
+            </svg>
+        </button>
+        <div id="dropdown" class="hidden z-10 w-56 bg-white rounded divide-y divide-gray-100 shadow" data-popper-reference-hidden="true" data-popper-escaped="true" data-popper-placement="top">
+            <ul class="text-sm text-gray-600" aria-labelledby="dropdown-button">
+                <li>
+                    <button type="button" class="inline-flex py-2 px-4 w-full hover:bg-gray-100">Productos</button>
+                </li>
+                <li>
+                    <button type="button" class="inline-flex py-2 px-4 w-full hover:bg-gray-100">Veterinaria</button>
+                </li>
+                <li>
+                    <button type="button" class="inline-flex py-2 px-4 w-full hover:bg-gray-100">Design</button>
+                </li>
+                <li>
+                    <button type="button" class="inline-flex py-2 px-4 w-full hover:bg-gray-100">Logos</button>
+                </li>
+            </ul>
+        </div>
+        <div class="relative w-full">
+            <input type="search" id="search-dropdown" class="block p-3 w-full z-20 text-sm text-gray-600 bg-gray-50 border-figma border-gray-200 rounded-r-lg outline-none focus:ring-0 !border-l-0" placeholder="Buscar por categoría o prod." required>
+            <button type="submit" class="absolute top-0 right-0 p-3 text-sm font-medium text-black bg-primary-700 rounded-r-lg border-figma cursor-pointer flex items-center gap-2">
+                <svg class="w-4 h-5 md:h-4 mr-0 md:mr-2" aria-hidden="true">
+                    <use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#search"></use>
+                </svg>
+                <span class="hidden md:block">Buscar</span></button>
+        </div>
+    </form>
+</div>
+            <div class="flex items-center">
+                <div class="flex items-center mr-3 gap-4 text-gray-600 text-sm font-medium">
+    <a href="#" class="hover:text-secondary-700 cursor-pointer">Fatro</a>
+    <a href="#" class="hover:text-secondary-700 cursor-pointer">Sobre nosotros</a>
+    <a href="#" class="hover:text-secondary-700 cursor-pointer">Contacto</a>
+    <a href="#" class="hover:text-secondary-700 cursor-pointer">Login</a>
+</div>
+
+                
+                
+
+                
+                    <button
+                        data-drawer-target="drawer-ui-components"
+                        data-drawer-show="drawer-ui-components"
+                        aria-controls="drawer-ui-components"
+                        class="inline-flex items-center text-black border-black border-2 bg-primary-700 hover:bg-primary-800 focus:ring-4 focus:ring-primary-300
+                            font-medium rounded-lg text-sm px-4 lg:px-5 py-2 lg:py-2.5 mr-2 lg:mr-0 focus:outline-none cursor-pointer">
+                        <svg class="w-3.5 h-3.5 mr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 20">
+                        <path d="M16 14V2a2 2 0 0 0-2-2H2a2 2 0 0 0-2 2v15a3 3 0 0 0 3 3h12a1 1 0 0 0 0-2h-1v-2a2 2 0 0 0 2-2ZM4 2h2v12H4V2Zm8 16H3a1 1 0 0 1 0-2h9v2Z" />
+                        </svg>
+                        View components
+                    </button>
+                
+            </div>
+        </div>
+    </nav>
+    <nav class="bg-white border-gray-200 border-y relative">
+    <div class="grid py-0 px-4 mx-auto max-w-screen-xl md:px-6">
+      <div class="flex items-center lg:order-1 w-full">
+        <ul class="flex flex-col md:flex-row mt-0 space-x-8 text-sm font-medium text-gray-600 w-full">
+            <li class="w-full md:w-auto">
+              <a href="https://front.fatroibericas.sg-host.com/" aria-current="Inicio"
+                class="flex w-full justify-between items-center hover:text-secondary-700 cursor-pointer group relative p-3 md:px-0 md:py-4">
+                <span class="relative
+                    group-hover:after:content-['']
+                    group-hover:after:absolute
+                    group-hover:after:left-0
+                    group-hover:after:right-0
+                    group-hover:after:-bottom-2
+                    group-hover:after:h-1
+                    group-hover:after:bg-primary-500
+                    group-hover:after:rounded-lg
+                    group-[.is-active]:after:content-['']
+                    group-[.is-active]:after:absolute
+                    group-[.is-active]:after:left-0
+                    group-[.is-active]:after:right-0
+                    group-[.is-active]:after:-bottom-2
+                    group-[.is-active]:after:h-1
+                    group-[.is-active]:after:bg-primary-500
+                    group-[.is-active]:after:rounded-lg
+                ">
+                    Inicio
+                </span>
+              </a>
+            </li>
+            <li class="w-full md:w-auto">
+              <a
+                id="dropdown-button-megamenu-animales-de-compania"
+                data-mega-toggle="megamenu-animales-de-compania"
+                href="https://front.fatroibericas.sg-host.com/animales-de-compania/"
+                class="flex w-full justify-between items-center hover:text-secondary-700 cursor-pointer group relative p-3 md:px-0 md:py-4">
+                <span class="relative
+                    group-hover:after:content-['']
+                    group-hover:after:absolute
+                    group-hover:after:left-0
+                    group-hover:after:right-0
+                    group-hover:after:-bottom-2
+                    group-hover:after:h-1
+                    group-hover:after:bg-primary-500
+                    group-hover:after:rounded-lg
+                    group-[.is-active]:after:content-['']
+                    group-[.is-active]:after:absolute
+                    group-[.is-active]:after:left-0
+                    group-[.is-active]:after:right-0
+                    group-[.is-active]:after:-bottom-2
+                    group-[.is-active]:after:h-1
+                    group-[.is-active]:after:bg-primary-500
+                    group-[.is-active]:after:rounded-lg
+                ">
+                    Animales de compañía
+                </span>
+              <svg class="w-4 h-4 ml-2 flex-shrink-0"><use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#angle-down"></use></svg>
+              </a>
+              <nav id="megamenu-animales-de-compania" class="hidden opacity-0 pointer-events-none transition-all duration-300 transform -translate-y-4 z-50 absolute md:top-12 left-0 right-0 bg-white border-b border-gray-200 shadow-xl">
+    <div class="flex flex-col lg:flex-row justify-start py-4 px-4 gap-8 mx-auto max-w-screen-xl text-gray-600">
+        <ul class="flex flex-col gap-4 flex-auto lg:max-w-64">
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">Formaciones</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                </ul>   
+            </li>
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">Contenido técnico</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">Herramientas para veterinarios</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Cowcolations
+                        </a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+        <ul class="col-span flex-auto lg:max-w-64">
+            <li>
+                <a href="#" class="flex flex-col gap-2 p-3">
+                    <span class="font-semibold text-sm">Compromiso con el sector</span>
+                    <img src="https://front.fatroibericas.sg-host.com/images/megamenu/colaboramos-con-tu-solidaridad.png" class="w-[300px] h-auto" alt="Compromiso con el sector" />
+                </a>
+            </li>
+        </ul>
+        <ul class="col-span flex-none lg:max-w-96">
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">El especialista responde</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Anestesia y analgesia</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-5.jpg" alt="Bordered avatar">
+                                Avatar/Leslie Livingston
+                            </span>
+                            
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Anestesia y analgesia, Cirugía y traumatología</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-5.jpg" alt="Bordered avatar">
+                                Avatar/Leslie Livingston
+                            </span>
+                            
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Anestesia y analgesia</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-5.jpg" alt="Bordered avatar">
+                                Avatar/Leslie Livingston
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Cirugía y traumatología</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-2.jpg" alt="Bordered avatar">
+                                Avatar/Dr. Martinez
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Medicina interna</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-3.jpg" alt="Bordered avatar">
+                                Avatar/Dr. Rodriguez
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Dermatología veterinaria</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-4.jpg" alt="Bordered avatar">
+                                Avatar/Dra. Garcia
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Reproducción animal</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-1.jpg" alt="Bordered avatar">
+                                Avatar/Dr. Lopez
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+        <div class="flex-1 lg:max-w-80">
+            <figure>
+                <img src="https://front.fatroibericas.sg-host.com/images/megamenu/megamenu-compania.jpg" class="block w-full h-auto" alt="Megamenu animales de compañía" />
+            </figure>
+            <h2 class="mt-2 mb-2 font-semibold text-gray-600 text-base">Our brands</h2>
+            <p class="mb-2 font-light text-gray-600 text-sm">At JBS Foods, we pride ourselves on a portfolio of brands that cater to a variety of preferences.</p>
+            <a href="#" class="inline-flex items-center text-sm font-medium text-secondary-700">
+                Explore our brands
+                <svg class="w-4 h-4" aria-hidden="true"><use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#arrow-right"></use></svg>
+            </a>
+        </div>
+    </div>
+    <div class="py-4 px-4 mx-auto max-w-screen-xl md:px-6 border-t border-gray-200 mt-4 pt-8 pb-8">
+        <p class="flex items-center gap-1 text-secondary-700"><a href="#" class="text-secondary-700 flex items-center gap-1">Descrubre los <span class="font-black">productos Fatro</span> <svg class="w-4 h-4" aria-hidden="true"><use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#arrow-right"></use></svg></a></p>
+    </div>
+</nav>
+            </li>
+            <li class="w-full md:w-auto">
+              <a 
+                id="dropdown-button-megamenu-equino"
+                data-mega-toggle="megamenu-equino"
+                href="https://front.fatroibericas.sg-host.com/equino/"
+                class="flex w-full justify-between items-center hover:text-secondary-700 cursor-pointer group relative p-3 md:px-0 md:py-4">
+                <span class="relative
+                    group-hover:after:content-['']
+                    group-hover:after:absolute
+                    group-hover:after:left-0
+                    group-hover:after:right-0
+                    group-hover:after:-bottom-2
+                    group-hover:after:h-1
+                    group-hover:after:bg-primary-500
+                    group-hover:after:rounded-lg
+                    group-[.is-active]:after:content-['']
+                    group-[.is-active]:after:absolute
+                    group-[.is-active]:after:left-0
+                    group-[.is-active]:after:right-0
+                    group-[.is-active]:after:-bottom-2
+                    group-[.is-active]:after:h-1
+                    group-[.is-active]:after:bg-primary-500
+                    group-[.is-active]:after:rounded-lg
+                ">
+                    Equino
+                </span>
+                <svg class="w-4 h-4 ml-2 flex-shrink-0"><use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#angle-down"></use></svg>
+              </a>
+              <nav id="megamenu-equino" class="hidden opacity-0 pointer-events-none transition-all duration-300 transform -translate-y-4 z-50 absolute md:top-12 left-0 right-0 bg-white border-b border-gray-200 shadow-xl">
+    <div class="flex flex-col lg:flex-row justify-start py-4 px-4 gap-8 mx-auto max-w-screen-xl text-gray-600">
+        <ul class="flex flex-col gap-4 flex-auto lg:max-w-64">
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">Formaciones</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                </ul>   
+            </li>
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">Contenido técnico</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">Herramientas para veterinarios</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Cowcolations
+                        </a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+        <div class="flex-1 lg:max-w-80">
+            <h2 class="mt-2 mb-2 font-semibold text-gray-600 text-base">Our brands</h2>
+            <p class="mb-2 font-light text-gray-600 text-sm">At JBS Foods, we pride ourselves on a portfolio of brands that cater to a variety of preferences.</p>
+            <a href="#" class="inline-flex items-center text-sm font-medium text-secondary-700">
+                Explore our brands
+                <svg class="w-4 h-4" aria-hidden="true"><use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#arrow-right"></use></svg>
+            </a>
+        </div>
+    </div>
+    <div class="py-4 px-4 mx-auto max-w-screen-xl md:px-6 border-t border-gray-200 mt-4 pt-8 pb-8">
+        <p class="flex items-center gap-1 text-secondary-700"><a href="#" class="text-secondary-700 flex items-center gap-1">Descrubre los <span class="font-black">productos Fatro</span> <svg class="w-4 h-4" aria-hidden="true"><use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#arrow-right"></use></svg></a></p>
+    </div>
+</nav>
+            </li>
+            <li class="w-full md:w-auto">
+              <a 
+                id="dropdown-button-megamenu-porcino"
+                data-mega-toggle="megamenu-porcino"
+                href="https://front.fatroibericas.sg-host.com/porcino/"
+                class="flex w-full justify-between items-center hover:text-secondary-700 cursor-pointer group relative p-3 md:px-0 md:py-4">
+                <span class="relative
+                    group-hover:after:content-['']
+                    group-hover:after:absolute
+                    group-hover:after:left-0
+                    group-hover:after:right-0
+                    group-hover:after:-bottom-2
+                    group-hover:after:h-1
+                    group-hover:after:bg-primary-500
+                    group-hover:after:rounded-lg
+                    group-[.is-active]:after:content-['']
+                    group-[.is-active]:after:absolute
+                    group-[.is-active]:after:left-0
+                    group-[.is-active]:after:right-0
+                    group-[.is-active]:after:-bottom-2
+                    group-[.is-active]:after:h-1
+                    group-[.is-active]:after:bg-primary-500
+                    group-[.is-active]:after:rounded-lg
+                ">
+                    Porcino
+                </span>
+                <svg class="w-4 h-4 ml-2 flex-shrink-0"><use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#angle-down"></use></svg>
+              </a>
+              <nav id="megamenu-porcino" class="hidden opacity-0 pointer-events-none transition-all duration-300 transform -translate-y-4 z-50 absolute md:top-12 left-0 right-0 bg-white border-b border-gray-200 shadow-xl">
+    <div class="flex flex-col lg:flex-row justify-start py-4 px-4 gap-8 mx-auto max-w-screen-xl text-gray-600">
+        <ul class="flex flex-col gap-4 flex-auto lg:max-w-64">
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">Formaciones</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                </ul>   
+            </li>
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">Contenido técnico</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">Herramientas para veterinarios</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Cowcolations
+                        </a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+        <ul class="col-span flex-auto lg:max-w-64">
+            <li>
+                <a href="#" class="flex flex-col gap-2 p-3">
+                    <span class="font-semibold text-sm">Compromiso con el sector</span>
+                    <img src="https://front.fatroibericas.sg-host.com/images/megamenu/carne-sana.png" class="w-[300px] h-auto" alt="Compromiso con el sector" />
+                </a>
+            </li>
+        </ul>
+        <ul class="col-span flex-none lg:max-w-96">
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">El especialista responde</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Anestesia y analgesia</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-5.jpg" alt="Bordered avatar">
+                                Avatar/Leslie Livingston
+                            </span>
+                            
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Anestesia y analgesia, Cirugía y traumatología</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-5.jpg" alt="Bordered avatar">
+                                Avatar/Leslie Livingston
+                            </span>
+                            
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Anestesia y analgesia</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-5.jpg" alt="Bordered avatar">
+                                Avatar/Leslie Livingston
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Cirugía y traumatología</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-2.jpg" alt="Bordered avatar">
+                                Avatar/Dr. Martinez
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Medicina interna</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-3.jpg" alt="Bordered avatar">
+                                Avatar/Dr. Rodriguez
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Dermatología veterinaria</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-4.jpg" alt="Bordered avatar">
+                                Avatar/Dra. Garcia
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Reproducción animal</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-1.jpg" alt="Bordered avatar">
+                                Avatar/Dr. Lopez
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+        <div class="flex-1 lg:max-w-80">
+            <figure>
+                <img src="https://front.fatroibericas.sg-host.com/images/megamenu/megamenu-procino.png" class="block w-full h-auto" alt="Megamenu animales de compañía" />
+            </figure>
+            <h2 class="mt-2 mb-2 font-semibold text-gray-600 text-base">Our brands</h2>
+            <p class="mb-2 font-light text-gray-600 text-sm">At JBS Foods, we pride ourselves on a portfolio of brands that cater to a variety of preferences.</p>
+            <a href="#" class="inline-flex items-center text-sm font-medium text-secondary-700">
+                Explore our brands
+                <svg class="w-4 h-4" aria-hidden="true"><use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#arrow-right"></use></svg>
+            </a>
+        </div>
+    </div>
+    <div class="py-4 px-4 mx-auto max-w-screen-xl md:px-6 border-t border-gray-200 mt-4 pt-8 pb-8">
+        <p class="flex items-center gap-1 text-secondary-700"><a href="#" class="text-secondary-700 flex items-center gap-1">Descrubre los <span class="font-black">productos Fatro</span> <svg class="w-4 h-4" aria-hidden="true"><use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#arrow-right"></use></svg></a></p>
+    </div>
+</nav>
+            </li>
+            <li class="w-full md:w-auto">
+              <a 
+                id="dropdown-button-megamenu-vacuno"
+                data-mega-toggle="megamenu-vacuno"
+                href="https://front.fatroibericas.sg-host.com/vacuno/"
+                class="flex w-full justify-between items-center hover:text-secondary-700 cursor-pointer group relative p-3 md:px-0 md:py-4">
+                <span class="relative
+                    group-hover:after:content-['']
+                    group-hover:after:absolute
+                    group-hover:after:left-0
+                    group-hover:after:right-0
+                    group-hover:after:-bottom-2
+                    group-hover:after:h-1
+                    group-hover:after:bg-primary-500
+                    group-hover:after:rounded-lg
+                    group-[.is-active]:after:content-['']
+                    group-[.is-active]:after:absolute
+                    group-[.is-active]:after:left-0
+                    group-[.is-active]:after:right-0
+                    group-[.is-active]:after:-bottom-2
+                    group-[.is-active]:after:h-1
+                    group-[.is-active]:after:bg-primary-500
+                    group-[.is-active]:after:rounded-lg
+                ">
+                    Vacuno
+                </span>
+                <svg class="w-4 h-4 ml-2 flex-shrink-0"><use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#angle-down"></use></svg>
+              </a>
+              <nav id="megamenu-vacuno" class="hidden opacity-0 pointer-events-none transition-all duration-300 transform -translate-y-4 z-50 absolute md:top-12 left-0 right-0 bg-white border-b border-gray-200 shadow-xl">
+    <div class="flex flex-col lg:flex-row justify-start py-4 px-4 gap-8 mx-auto max-w-screen-xl text-gray-600">
+        <ul class="flex flex-col gap-4 flex-auto lg:max-w-64">
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">Formaciones</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                </ul>   
+            </li>
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">Contenido técnico</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">Herramientas para veterinarios</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Cowcolations
+                        </a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+        <ul class="col-span flex-auto lg:max-w-64">
+            <li>
+                <a href="#" class="flex flex-col gap-2 p-3">
+                    <span class="font-semibold text-sm">Compromiso con el sector</span>
+                    <img src="https://front.fatroibericas.sg-host.com/images/megamenu/bebe-mucha-leche.png" class="w-[300px] h-auto" alt="Compromiso con el sector" />
+                </a>
+            </li>
+        </ul>
+        <ul class="col-span flex-none lg:max-w-96">
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">El especialista responde</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Anestesia y analgesia</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-5.jpg" alt="Bordered avatar">
+                                Avatar/Leslie Livingston
+                            </span>
+                            
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Anestesia y analgesia, Cirugía y traumatología</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-5.jpg" alt="Bordered avatar">
+                                Avatar/Leslie Livingston
+                            </span>
+                            
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Anestesia y analgesia</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-5.jpg" alt="Bordered avatar">
+                                Avatar/Leslie Livingston
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Cirugía y traumatología</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-2.jpg" alt="Bordered avatar">
+                                Avatar/Dr. Martinez
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Medicina interna</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-3.jpg" alt="Bordered avatar">
+                                Avatar/Dr. Rodriguez
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Dermatología veterinaria</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-4.jpg" alt="Bordered avatar">
+                                Avatar/Dra. Garcia
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Reproducción animal</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-1.jpg" alt="Bordered avatar">
+                                Avatar/Dr. Lopez
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+        <div class="flex-1 lg:max-w-80">
+            <figure>
+                <img src="https://front.fatroibericas.sg-host.com/images/megamenu/megamenu-vacuno.jpg" class="block w-full h-auto" alt="Megamenu animales de compañía" />
+            </figure>
+            <h2 class="mt-2 mb-2 font-semibold text-gray-600 text-base">Our brands</h2>
+            <p class="mb-2 font-light text-gray-600 text-sm">At JBS Foods, we pride ourselves on a portfolio of brands that cater to a variety of preferences.</p>
+            <a href="#" class="inline-flex items-center text-sm font-medium text-secondary-700">
+                Explore our brands
+                <svg class="w-4 h-4" aria-hidden="true"><use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#arrow-right"></use></svg>
+            </a>
+        </div>
+    </div>
+    <div class="py-4 px-4 mx-auto max-w-screen-xl md:px-6 border-t border-gray-200 mt-4 pt-8 pb-8">
+        <p class="flex items-center gap-1 text-secondary-700"><a href="#" class="text-secondary-700 flex items-center gap-1">Descrubre los <span class="font-black">productos Fatro</span> <svg class="w-4 h-4" aria-hidden="true"><use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#arrow-right"></use></svg></a></p>
+    </div>
+</nav>
+            </li>
+            <li class="w-full md:w-auto">
+              <a 
+                id="dropdown-button-megamenu-vetsics"
+                data-mega-toggle="megamenu-vetsics"
+                href="https://front.fatroibericas.sg-host.com/vetsics/"
+                class="flex w-full justify-between items-center hover:text-secondary-700 cursor-pointer group relative p-3 md:px-0 md:py-4">
+                <span class="relative
+                    group-hover:after:content-['']
+                    group-hover:after:absolute
+                    group-hover:after:left-0
+                    group-hover:after:right-0
+                    group-hover:after:-bottom-2
+                    group-hover:after:h-1
+                    group-hover:after:bg-primary-500
+                    group-hover:after:rounded-lg
+                    group-[.is-active]:after:content-['']
+                    group-[.is-active]:after:absolute
+                    group-[.is-active]:after:left-0
+                    group-[.is-active]:after:right-0
+                    group-[.is-active]:after:-bottom-2
+                    group-[.is-active]:after:h-1
+                    group-[.is-active]:after:bg-primary-500
+                    group-[.is-active]:after:rounded-lg
+                ">
+                    VetSICS
+                </span>
+                <svg class="w-4 h-4 ml-2 flex-shrink-0"><use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#angle-down"></use></svg>
+              </a>
+              <nav id="megamenu-vetsics" class="hidden opacity-0 pointer-events-none transition-all duration-300 transform -translate-y-4 z-50 absolute md:top-12 left-0 right-0 bg-white border-b border-gray-200 shadow-xl">
+    <div class="flex flex-col lg:flex-row justify-start py-4 px-4 gap-8 mx-auto max-w-screen-xl text-gray-600">
+        <ul class="flex flex-col gap-4 flex-auto lg:max-w-64">
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">Formaciones</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                </ul>   
+            </li>
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">Contenido técnico</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Connect with third-party tools that you're already using.
+                        </a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">Herramientas para veterinarios</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" title="Connect with third-party tools that you're already using." class="block px-3 text-sm gap-1 truncate text-ellipsis overflow-hidden font-light">
+                            Cowcolations
+                        </a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+        <ul class="col-span flex-auto lg:max-w-64">
+            <li>
+                <a href="#" class="flex flex-col gap-2 p-3">
+                    <span class="font-semibold text-sm">Compromiso con el sector</span>
+                    <img src="https://front.fatroibericas.sg-host.com/images/megamenu/vetsics.png" class="w-[300px] h-auto" alt="Compromiso con el sector" />
+                </a>
+            </li>
+        </ul>
+        <ul class="col-span flex-none lg:max-w-96">
+            <li>
+                <a href="#" class="flex p-3">
+                    <span class="font-semibold text-sm">El especialista responde</span>
+                </a>
+                <ul class="space-y-2 mt-4">
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Anestesia y analgesia</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-5.jpg" alt="Bordered avatar">
+                                Avatar/Leslie Livingston
+                            </span>
+                            
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Anestesia y analgesia, Cirugía y traumatología</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-5.jpg" alt="Bordered avatar">
+                                Avatar/Leslie Livingston
+                            </span>
+                            
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Anestesia y analgesia</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-5.jpg" alt="Bordered avatar">
+                                Avatar/Leslie Livingston
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Cirugía y traumatología</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-2.jpg" alt="Bordered avatar">
+                                Avatar/Dr. Martinez
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Medicina interna</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-3.jpg" alt="Bordered avatar">
+                                Avatar/Dr. Rodriguez
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Dermatología veterinaria</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-4.jpg" alt="Bordered avatar">
+                                Avatar/Dra. Garcia
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex flex-row justify-start items-center px-3 text-base gap-1">
+                            <span class="font-semibold">Reproducción animal</span>
+                            <span class="flex-none bg-gray-100 text-gray-800 text-xs font-medium inline-flex items-center px-1.5 py-0.5 rounded-xl border border-gray-300">
+                                <img class="w-4 h-4 rounded-full mr-2" src="https://flowbite.com/docs/images/people/profile-picture-1.jpg" alt="Bordered avatar">
+                                Avatar/Dr. Lopez
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+        <div class="flex-1 lg:max-w-80">
+            <figure>
+                <img src="https://front.fatroibericas.sg-host.com/images/megamenu/megamenu-vetsics.jpg" class="block w-full h-auto" alt="Megamenu animales de compañía" />
+            </figure>
+            <h2 class="mt-2 mb-2 font-semibold text-gray-600 text-base">Our brands</h2>
+            <p class="mb-2 font-light text-gray-600 text-sm">At JBS Foods, we pride ourselves on a portfolio of brands that cater to a variety of preferences.</p>
+            <a href="#" class="inline-flex items-center text-sm font-medium text-secondary-700">
+                Explore our brands
+                <svg class="w-4 h-4" aria-hidden="true"><use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#arrow-right"></use></svg>
+            </a>
+        </div>
+    </div>
+    <div class="py-4 px-4 mx-auto max-w-screen-xl md:px-6 border-t border-gray-200 mt-4 pt-8 pb-8">
+        <p class="flex items-center gap-1 text-secondary-700"><a href="#" class="text-secondary-700 flex items-center gap-1">Descrubre los <span class="font-black">productos Fatro</span> <svg class="w-4 h-4" aria-hidden="true"><use href="https://front.fatroibericas.sg-host.com/sprites/icons.svg#arrow-right"></use></svg></a></p>
+    </div>
+</nav>
+            </li>
+        </ul>
+      </div>
+    </div>
+</nav>
+
+
+  
+  
+</header>
+
+
+
+  
+
+  
+
+  
+    <div id="drawer-ui-components"
+     class="fixed top-0 left-0 z-50 h-screen p-4 overflow-y-auto transition-transform -translate-x-full bg-white w-64"
+     tabindex="-1"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="drawer-ui-components-label">
+  <h5 id="drawer-ui-components-label" class="text-base font-semibold text-gray-500 uppercase">
+    All components
+  </h5>
+
+  <button type="button"
+          data-drawer-hide="drawer-ui-components"
+          aria-controls="drawer-ui-components"
+          class="text-gray-400 bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm w-8 h-8 absolute top-2.5 end-2.5 inline-flex items-center justify-center">
+    <svg class="w-3 h-3" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 14">
+      <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="m1 1 6 6m0 0 6 6M7 7l6-6M7 7l-6 6"/>
+    </svg>
+    <span class="sr-only">Close menu</span>
+  </button>
+
+  <div class="py-4 px-2 overflow-y-auto">
+    <ul class="space-y-1 font-medium">
+      
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/blog/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/blog/blog.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/blog/blog-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              1. Blog
+            </span>
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/blog-posts-with-featured-image/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/blog-posts-with-featured-image.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/blog-posts-with-featured-image-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              2. Blog Posts with Featured Image
+            </span>
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/cta-section/cta-section-left/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/cta-section.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/cta-section-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              3. CTA Section Left
+            </span>
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/cta-section/cta-section-right/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/cta-section.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/cta-section-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              4. CTA Section Right
+            </span>
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/customer-logos/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/customer-logos.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/customer-logos-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              5. Customer Logos
+            </span>
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/features/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/features.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/features-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              6. Features
+            </span>
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/footer/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/footer.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/footer-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              7. Footer
+            </span>
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/header/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/header.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/header-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              8. Header
+            </span>
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/hero/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/hero.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/hero-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              9. Hero
+            </span>
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/hero-block/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/hero-block.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/hero-block-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              10. Hero Block
+            </span>
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/kanban/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/kanban.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/kanban-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              11. Kanban
+            </span>
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/preheader/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/preheader.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/preheader-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              12. PreHeader
+            </span>
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/products-block/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/products.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/products-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              13. Products Block
+            </span>
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/products-catalog/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/product-catalog.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/product-catalog-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              14. Products Catalog
+            </span>
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/steppers/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/steppers.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/steppers-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              15. Steppers
+            </span>
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="https://front.fatroibericas.sg-host.com/components/steppers-navigation/"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                     text-gray-900 hover:bg-gray-100 "
+            >
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/steppers-navigation.svg" alt="" class="block dark:hidden w-5 h-5">
+              <img src="https://front.fatroibericas.sg-host.com/images/components/steppers-navigation-dark.svg" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              16. Steppers Navigation
+            </span>
+          </a>
+        </li>
+      
+    </ul>
+  </div>
+</div>
+
+  
+
+
+  
+  <main class="w-full antialiased">
+    
+<section class="max-w-screen-xl mx-auto px-5 py-5">
+  <form class="max-w-sm mx-auto">
+    <div class="mb-5">
+      <label for="email" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Your email</label>
+      <input type="email" id="email" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="name@flowbite.com" required />
+    </div>
+    <div class="mb-5">
+      <label for="password" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Your password</label>
+      <input type="password" id="password" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" required />
+    </div>
+    <div class="flex items-start mb-5">
+      <div class="flex items-center h-5">
+        <input id="remember" type="checkbox" value="" class="w-4 h-4 border border-gray-300 rounded-sm bg-gray-50 focus:ring-3 focus:ring-blue-300 dark:bg-gray-700 dark:border-gray-600 dark:focus:ring-blue-600 dark:ring-offset-gray-800 dark:focus:ring-offset-gray-800" required />
+      </div>
+      <label for="remember" class="ms-2 text-sm font-medium text-gray-900 dark:text-gray-300">Remember me</label>
+    </div>
+    <button type="submit" class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Submit</button>
+  </form>
+</section>
+
+<section class="max-w-screen-xl mx-auto px-5 py-5">
+  <form class="max-w-md mx-auto">
+    <div class="relative z-0 w-full mb-5 group">
+        <input type="email" name="floating_email" id="floating_email" class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:text-white dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer" placeholder=" " required />
+        <label for="floating_email" class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto peer-focus:text-blue-600 peer-focus:dark:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Email address</label>
+    </div>
+    <div class="relative z-0 w-full mb-5 group">
+        <input type="password" name="floating_password" id="floating_password" class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:text-white dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer" placeholder=" " required />
+        <label for="floating_password" class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 peer-focus:text-blue-600 peer-focus:dark:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Password</label>
+    </div>
+    <div class="relative z-0 w-full mb-5 group">
+        <input type="password" name="repeat_password" id="floating_repeat_password" class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:text-white dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer" placeholder=" " required />
+        <label for="floating_repeat_password" class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 peer-focus:text-blue-600 peer-focus:dark:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Confirm password</label>
+    </div>
+    <div class="grid md:grid-cols-2 md:gap-6">
+      <div class="relative z-0 w-full mb-5 group">
+          <input type="text" name="floating_first_name" id="floating_first_name" class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:text-white dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer" placeholder=" " required />
+          <label for="floating_first_name" class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 peer-focus:text-blue-600 peer-focus:dark:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">First name</label>
+      </div>
+      <div class="relative z-0 w-full mb-5 group">
+          <input type="text" name="floating_last_name" id="floating_last_name" class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:text-white dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer" placeholder=" " required />
+          <label for="floating_last_name" class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 peer-focus:text-blue-600 peer-focus:dark:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Last name</label>
+      </div>
+    </div>
+    <div class="grid md:grid-cols-2 md:gap-6">
+      <div class="relative z-0 w-full mb-5 group">
+          <input type="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" name="floating_phone" id="floating_phone" class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:text-white dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer" placeholder=" " required />
+          <label for="floating_phone" class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 peer-focus:text-blue-600 peer-focus:dark:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Phone number (123-456-7890)</label>
+      </div>
+      <div class="relative z-0 w-full mb-5 group">
+          <input type="text" name="floating_company" id="floating_company" class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:text-white dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer" placeholder=" " required />
+          <label for="floating_company" class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 peer-focus:text-blue-600 peer-focus:dark:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Company (Ex. Google)</label>
+      </div>
+    </div>
+    <button type="submit" class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Submit</button>
+  </form>  
+</section>
+
+<section class="max-w-screen-xl mx-auto px-5 py-5">
+  <form class="max-w-sm mx-auto">
+    <div class="mb-5">
+        <label for="large-input" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Large input</label>
+        <input type="text" id="large-input" class="block w-full p-4 text-gray-900 border border-gray-300 rounded-lg bg-gray-50 text-base focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500">
+    </div>
+    <div class="mb-5">
+        <label for="base-input" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Base input</label>
+        <input type="text" id="base-input" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500">
+    </div>
+    <div>
+        <label for="small-input" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Small input</label>
+        <input type="text" id="small-input" class="block w-full p-2 text-gray-900 border border-gray-300 rounded-lg bg-gray-50 text-xs focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500">
+    </div>
+  </form>
+</section>
+
+<section class="max-w-screen-xl mx-auto px-5 py-5">
+  <form class="max-w-sm mx-auto">
+    <input type="text" id="disabled-input" aria-label="disabled input" class="mb-5 bg-gray-100 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 cursor-not-allowed dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-gray-400 dark:focus:ring-blue-500 dark:focus:border-blue-500" value="Disabled input" disabled>
+    <input type="text" id="disabled-input-2" aria-label="disabled input 2" class="bg-gray-100 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 cursor-not-allowed dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-gray-400 dark:focus:ring-blue-500 dark:focus:border-blue-500" value="Disabled readonly input" disabled readonly>
+  </form>  
+</section>
+
+<section class="max-w-screen-xl mx-auto px-5 py-5">
+  <form class="max-w-sm mx-auto">
+    <div class="mb-5">
+      <label for="email" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Your email</label>
+      <input type="email" id="email" class="shadow-xs bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500 dark:shadow-xs-light" placeholder="name@flowbite.com" required />
+    </div>
+    <div class="mb-5">
+      <label for="password" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Your password</label>
+      <input type="password" id="password" class="shadow-xs bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500 dark:shadow-xs-light" required />
+    </div>
+    <div class="mb-5">
+      <label for="repeat-password" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Repeat password</label>
+      <input type="password" id="repeat-password" class="shadow-xs bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500 dark:shadow-xs-light" required />
+    </div>
+    <div class="flex items-start mb-5">
+      <div class="flex items-center h-5">
+        <input id="terms" type="checkbox" value="" class="w-4 h-4 border border-gray-300 rounded-sm bg-gray-50 focus:ring-3 focus:ring-blue-300 dark:bg-gray-700 dark:border-gray-600 dark:focus:ring-blue-600 dark:ring-offset-gray-800 dark:focus:ring-offset-gray-800" required />
+      </div>
+      <label for="terms" class="ms-2 text-sm font-medium text-gray-900 dark:text-gray-300">I agree with the <a href="#" class="text-blue-600 hover:underline dark:text-blue-500">terms and conditions</a></label>
+    </div>
+    <button type="submit" class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Register new account</button>
+  </form>
+</section>
+
+<section class="max-w-screen-xl mx-auto px-5 py-5">
+  <form class="max-w-sm mx-auto"> 
+    <label for="email" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Your email</label>
+    <input type="email" id="email" aria-describedby="helper-text-explanation" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5  dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="name@flowbite.com">
+  
+    <p id="helper-text-explanation" class="mt-2 text-sm text-gray-500 dark:text-gray-400">We’ll never share your details. Read our <a href="#" class="font-medium text-blue-600 hover:underline dark:text-blue-500">Privacy Policy</a>.</p>
+  </form>  
+</section>
+
+<section class="max-w-screen-xl mx-auto px-5 py-5">
+  <form class="max-w-sm mx-auto">
+    <label for="email-address-icon" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Your Email</label>
+    <div class="relative">
+      <div class="absolute inset-y-0 start-0 flex items-center ps-3.5 pointer-events-none">
+        <svg class="w-4 h-4 text-gray-500 dark:text-gray-400" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 16">
+          <path d="m10.036 8.278 9.258-7.79A1.979 1.979 0 0 0 18 0H2A1.987 1.987 0 0 0 .641.541l9.395 7.737Z"/>
+          <path d="M11.241 9.817c-.36.275-.801.425-1.255.427-.428 0-.845-.138-1.187-.395L0 2.6V14a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V2.5l-8.759 7.317Z"/>
+        </svg>
+      </div>
+      <input type="text" id="email-address-icon" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full ps-10 p-2.5  dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="name@flowbite.com">
+    </div>
+  </form>
+</section>
+
+<section class="max-w-screen-xl mx-auto px-5 py-5">
+  <form class="max-w-sm mx-auto">
+    <label for="website-admin" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Username</label>
+    <div class="flex">
+      <span class="inline-flex items-center px-3 text-sm text-gray-900 bg-gray-200 border border-e-0 border-gray-300 rounded-s-md dark:bg-gray-600 dark:text-gray-400 dark:border-gray-600">
+        <svg class="w-4 h-4 text-gray-500 dark:text-gray-400" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M10 0a10 10 0 1 0 10 10A10.011 10.011 0 0 0 10 0Zm0 5a3 3 0 1 1 0 6 3 3 0 0 1 0-6Zm0 13a8.949 8.949 0 0 1-4.951-1.488A3.987 3.987 0 0 1 9 13h2a3.987 3.987 0 0 1 3.951 3.512A8.949 8.949 0 0 1 10 18Z"/>
+        </svg>
+      </span>
+      <input type="text" id="website-admin" class="rounded-none rounded-e-lg bg-gray-50 border border-gray-300 text-gray-900 focus:ring-blue-500 focus:border-blue-500 block flex-1 min-w-0 w-full text-sm p-2.5  dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="Bonnie Green">
+    </div>
+  </form>
+</section>
+
+<section class="max-w-screen-xl mx-auto px-5 py-5">
+  <form class="max-w-sm mx-auto">
+    <div class="mb-5">
+      <label for="username-success" class="block mb-2 text-sm font-medium text-green-700 dark:text-green-500">Your name</label>
+      <input type="text" id="username-success" class="bg-green-50 border border-green-500 text-green-900 dark:text-green-400 placeholder-green-700 dark:placeholder-green-500 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 block w-full p-2.5 dark:bg-gray-700 dark:border-green-500" placeholder="Bonnie Green">
+      <p class="mt-2 text-sm text-green-600 dark:text-green-500"><span class="font-medium">Alright!</span> Username available!</p>
+    </div>
+    <div>
+      <label for="username-error" class="block mb-2 text-sm font-medium text-red-700 dark:text-red-500">Your name</label>
+      <input type="text" id="username-error" class="bg-red-50 border border-red-500 text-red-900 placeholder-red-700 text-sm rounded-lg focus:ring-red-500 dark:bg-gray-700 focus:border-red-500 block w-full p-2.5 dark:text-red-500 dark:placeholder-red-500 dark:border-red-500" placeholder="Bonnie Green">
+      <p class="mt-2 text-sm text-red-600 dark:text-red-500"><span class="font-medium">Oops!</span> Username already taken!</p>
+    </div>
+  </form> 
+</section>
+
+<section class="max-w-screen-xl mx-auto px-5 py-5"> 
+  <form class="max-w-sm mx-auto">
+    <label for="message" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Your message</label>
+    <textarea id="message" rows="4" class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="Leave a comment..."></textarea>
+  </form>
+</section>
+
+<section class="max-w-screen-xl mx-auto px-5 py-5">   
+  <form class="max-w-sm mx-auto">
+    <label for="countries" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Select your country</label>
+    <select id="countries" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500">
+
+      <option>United States</option>
+      <option>Canada</option>
+      <option>France</option>
+      <option>Germany</option>
+    </select>
+  </form>
+</section>
+
+<section class="max-w-screen-xl mx-auto px-5 py-5">
+  <fieldset>
+    <legend class="sr-only">Checkbox variants</legend>
+  
+    <div class="flex items-center mb-4">
+        <input checked id="checkbox-1" type="checkbox" value="" class="w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 rounded-sm focus:ring-blue-500 dark:focus:ring-blue-600 dark:ring-offset-gray-800 dark:focus:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600" >
+        <label for="checkbox-1" class="ms-2 text-sm font-medium text-gray-900 dark:text-gray-300">I agree to the <a href="#" class="text-blue-600 hover:underline dark:text-blue-500">terms and conditions</a>.</label>
+    </div>
+  
+    <div class="flex items-center mb-4">
+        <input id="checkbox-2" type="checkbox" value="" class="w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 rounded-sm focus:ring-blue-500 dark:focus:ring-blue-600 dark:ring-offset-gray-800 dark:focus:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600">
+        <label for="checkbox-2" class="ms-2 text-sm font-medium text-gray-900 dark:text-gray-300">I want to get promotional offers</label>
+    </div>
+  
+    <div class="flex items-center mb-4">
+        <input id="checkbox-3" type="checkbox" value="" class="w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 rounded-sm focus:ring-blue-500 dark:focus:ring-blue-600 dark:ring-offset-gray-800 dark:focus:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600">
+        <label for="checkbox-3" class="ms-2 text-sm font-medium text-gray-900 dark:text-gray-300">I am 18 years or older</label>
+    </div>
+    
+    <div class="flex mb-4">
+        <div class="flex items-center h-5">
+            <input id="helper-checkbox" aria-describedby="helper-checkbox-text" type="checkbox" value="" class="w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 rounded-sm focus:ring-blue-500 dark:focus:ring-blue-600 dark:ring-offset-gray-800 dark:focus:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600">
+        </div>
+        <div class="ms-2 text-sm">
+            <label for="helper-checkbox" class="font-medium text-gray-900 dark:text-gray-300">Free shipping via Flowbite</label>
+            <p id="helper-checkbox-text" class="text-xs font-normal text-gray-500 dark:text-gray-400">For orders shipped from $25 in books or $29 in other categories</p>
+        </div>
+    </div>
+  
+    <div class="flex items-center">
+        <input id="international-shipping-disabled" type="checkbox" value="" class="w-4 h-4 border-gray-300 rounded-sm bg-gray-50 focus:ring-3 focus:ring-blue-300 dark:bg-gray-700 dark:border-gray-600 dark:focus:ring-blue-600 dark:ring-offset-gray-800 dark:focus:ring-offset-gray-800" disabled>
+        <label for="international-shipping-disabled" class="ms-2 text-sm font-medium text-gray-400 dark:text-gray-500">Eligible for international shipping (disabled)</label>
+    </div>
+  </fieldset>  
+</section>
+
+<section class="max-w-screen-xl mx-auto px-5 py-5">
+  <fieldset>
+    <legend class="sr-only">Countries</legend>
+  
+    <div class="flex items-center mb-4">
+      <input id="country-option-1" type="radio" name="countries" value="USA" class="w-4 h-4 border-gray-300 focus:ring-2 focus:ring-blue-300 dark:focus:ring-blue-600 dark:focus:bg-blue-600 dark:bg-gray-700 dark:border-gray-600" checked>
+      <label for="country-option-1" class="block ms-2  text-sm font-medium text-gray-900 dark:text-gray-300">
+        United States
+      </label>
+    </div>
+  
+    <div class="flex items-center mb-4">
+      <input id="country-option-2" type="radio" name="countries" value="Germany" class="w-4 h-4 border-gray-300 focus:ring-2 focus:ring-blue-300 dark:focus:ring-blue-600 dark:focus:bg-blue-600 dark:bg-gray-700 dark:border-gray-600">
+      <label for="country-option-2" class="block ms-2 text-sm font-medium text-gray-900 dark:text-gray-300">
+        Germany
+      </label>
+    </div>
+  
+    <div class="flex items-center mb-4">
+      <input id="country-option-3" type="radio" name="countries" value="Spain" class="w-4 h-4 border-gray-300 focus:ring-2 focus:ring-blue-300 dark:focus:ring-blue-600 dark:bg-gray-700 dark:border-gray-600">
+      <label for="country-option-3" class="block ms-2 text-sm font-medium text-gray-900 dark:text-gray-300">
+        Spain
+      </label>
+    </div>
+  
+    <div class="flex items-center mb-4">
+      <input id="country-option-4" type="radio" name="countries" value="United Kingdom" class="w-4 h-4 border-gray-300 focus:ring-2 focus:ring-blue-300 dark:focus-ring-blue-600 dark:bg-gray-700 dark:border-gray-600">
+      <label for="country-option-4" class="block ms-2 text-sm font-medium text-gray-900 dark:text-gray-300">
+        United Kingdom
+      </label>
+    </div>
+  
+    <div class="flex items-center">
+      <input id="option-disabled" type="radio" name="countries" value="China" class="w-4 h-4 border-gray-200 focus:ring-2 focus:ring-blue-300 dark:focus:ring-blue-600 dark:bg-gray-700 dark:border-gray-600" disabled>
+      <label for="option-disabled" class="block ms-2 text-sm font-medium text-gray-300 dark:text-gray-700">
+        China (disabled)
+      </label>
+    </div>
+  </fieldset>    
+</section>
+
+<section class="max-w-screen-xl mx-auto px-5 py-5">
+  <form class="max-w-lg mx-auto">
+    <label class="block mb-2 text-sm font-medium text-gray-900 dark:text-white" for="user_avatar">Upload file</label>
+    <input class="block w-full text-sm text-gray-900 border border-gray-300 rounded-lg cursor-pointer bg-gray-50 dark:text-gray-400 focus:outline-none dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400" aria-describedby="user_avatar_help" id="user_avatar" type="file">
+    <div class="mt-1 text-sm text-gray-500 dark:text-gray-300" id="user_avatar_help">A profile picture is useful to confirm your are logged into your account</div>
+  </form>
+</section>
+
+<section class="max-w-screen-xl mx-auto px-5 py-5">
+  <label class="inline-flex items-center mb-5 cursor-pointer">
+    <input type="checkbox" value="" class="sr-only peer">
+    <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 dark:peer-focus:ring-blue-800 rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:w-5 after:h-5 after:transition-all dark:border-gray-600 peer-checked:bg-blue-600 dark:peer-checked:bg-blue-600"></div>
+    <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300">Toggle me</span>
+  </label>
+  
+  <label class="inline-flex items-center mb-5 cursor-pointer">
+    <input type="checkbox" value="" class="sr-only peer" checked>
+    <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 dark:peer-focus:ring-blue-800 rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:w-5 after:h-5 after:transition-all dark:border-gray-600 peer-checked:bg-blue-600 dark:peer-checked:bg-blue-600"></div>
+    <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300">Checked toggle</span>
+  </label>
+  
+  <label class="inline-flex items-center mb-5 cursor-pointer">
+    <input type="checkbox" value="" class="sr-only peer" disabled>
+    <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 dark:peer-focus:ring-blue-800 rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:w-5 after:h-5 after:transition-all dark:border-gray-600 peer-checked:bg-blue-600 dark:peer-checked:bg-blue-600"></div>
+    <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300">Disabled toggle</span>
+  </label>  
+</section>
+
+
+<footer class="bg-gray-800">
+  <div class="top-footer"></div>
+  <div class="p-4 py-6 mx-auto max-w-screen-xl md:p-8 lg:-10">
+      <div class="grid grid-cols-2 gap-8 lg:grid-cols-6">
+          <div class="col-span-2">
+              <a href="https://front.fatroibericas.sg-host.com/" class="flex items-center mb-2 text-2xl font-semibold text-white max-w-20">
+                  <img src="https://front.fatroibericas.sg-host.com/images/logos/logo-fatro.svg" alt="FATRO" class="w-full max-w-20">
+              </a>
+              <p class="my-4 font-light text-white">Flowbite is a open-source library of over 400+ web components and interactive elements built with the utility classes from Tailwind CSS.</p>
+              <ul class="flex mt-5 space-x-6">
+                  <li>
+                      <a href="#" class="text-white">
+                          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" /></svg>
+                      </a>
+                  </li>
+                  <li>
+                      <a href="#" class="text-white">
+                          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd" /></svg>
+                      </a>
+                  </li>
+                  <li>
+                      <a href="#" class="text-white">
+                          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84" /></svg>
+                      </a>
+                  </li>
+                  <li>
+                      <a href="#" class="text-white">
+                          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" /></svg>
+                      </a>
+                  </li>
+                  <li>
+                      <a href="#" class="text-white">
+                          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c5.51 0 10-4.48 10-10S17.51 2 12 2zm6.605 4.61a8.502 8.502 0 011.93 5.314c-.281-.054-3.101-.629-5.943-.271-.065-.141-.12-.293-.184-.445a25.416 25.416 0 00-.564-1.236c3.145-1.28 4.577-3.124 4.761-3.362zM12 3.475c2.17 0 4.154.813 5.662 2.148-.152.216-1.443 1.941-4.48 3.08-1.399-2.57-2.95-4.675-3.189-5A8.687 8.687 0 0112 3.475zm-3.633.803a53.896 53.896 0 013.167 4.935c-3.992 1.063-7.517 1.04-7.896 1.04a8.581 8.581 0 014.729-5.975zM3.453 12.01v-.26c.37.01 4.512.065 8.775-1.215.25.477.477.965.694 1.453-.109.033-.228.065-.336.098-4.404 1.42-6.747 5.303-6.942 5.629a8.522 8.522 0 01-2.19-5.705zM12 20.547a8.482 8.482 0 01-5.239-1.8c.152-.315 1.888-3.656 6.703-5.337.022-.01.033-.01.054-.022a35.318 35.318 0 011.823 6.475 8.4 8.4 0 01-3.341.684zm4.761-1.465c-.086-.52-.542-3.015-1.659-6.084 2.679-.423 5.022.271 5.314.369a8.468 8.468 0 01-3.655 5.715z" clip-rule="evenodd" /></svg>
+                      </a>
+                  </li>
+              </ul>
+          </div>
+          <div class="lg:mx-auto">
+              <h2 class="mb-6 text-sm font-semibold uppercase text-[var(--colors-text-text-body-soft)]">Company</h2>
+              <ul class="text-white">
+                  <li class="mb-4">
+                      <a href="#" class=" hover:underline">About</a>
+                  </li>
+                  <li class="mb-4">
+                      <a href="#" class="hover:underline">Careers</a>
+                  </li>
+                  <li class="mb-4">
+                      <a href="#" class="hover:underline">Brand Center</a>
+                  </li>
+                  <li class="mb-4">
+                      <a href="#" class="hover:underline">Blog</a>
+                  </li>
+              </ul>
+          </div>
+          <div class="lg:mx-auto">
+              <h2 class="mb-6 text-sm font-semibold text-[var(--colors-text-text-body-soft)] uppercase">Help center</h2>
+              <ul class="text-white">
+                  <li class="mb-4">
+                      <a href="#" class="hover:underline">Discord Server</a>
+                  </li>
+                  <li class="mb-4">
+                      <a href="#" class="hover:underline">Twitter</a>
+                  </li>
+                  <li class="mb-4">
+                      <a href="#" class="hover:underline">Facebook</a>
+                  </li>
+                  <li class="mb-4">
+                      <a href="#" class="hover:underline">Contact Us</a>
+                  </li>
+              </ul>
+          </div>
+          <div class="lg:mx-auto">
+              <h2 class="mb-6 text-sm font-semibold text-[var(--colors-text-text-body-soft)] uppercase">Legal</h2>
+              <ul class="text-white">
+                  <li class="mb-4">
+                      <a href="#" class="hover:underline">Privacy Policy</a>
+                  </li>
+                  <li class="mb-4">
+                      <a href="#" class="hover:underline">Licensing</a>
+                  </li>
+                  <li class="mb-4">
+                      <a href="#" class="hover:underline">Terms</a>
+                  </li>
+              </ul>
+          </div>
+          <div class="lg:mx-auto">
+              <h2 class="mb-6 text-sm font-semibold text-[var(--colors-text-text-body-soft)] uppercase">Download</h2>
+              <ul class="text-white">
+                  <li class="mb-4">
+                      <a href="#" class="hover:underline">iOS</a>
+                  </li>
+                  <li class="mb-4">
+                      <a href="#" class="hover:underline">Android</a>
+                  </li>
+                  <li class="mb-4">
+                      <a href="#" class="hover:underline">Windows</a>
+                  </li>
+                  <li class="mb-4">
+                      <a href="#" class="hover:underline">MacOS</a>
+                  </li>
+              </ul>
+          </div>
+      </div>
+      <hr class="my-6 border-slate-500 sm:mx-auto lg:my-8">
+      <span class="block text-sm text-center text-white">© 2021-2022 <a href="#" class="hover:underline">Flowbite™</a>. All Rights Reserved.</span>
+  </div>
+</footer>
+  </main>
+  
+  
+
+
+
+  <script src="https://front.fatroibericas.sg-host.com/_bundles/js/app.bundle.js" defer></script>
+</body>
+
+</html>

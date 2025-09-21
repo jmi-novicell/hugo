@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="350" viewBox="0 0 600 350" role="img" aria-label="Preheader (dark)">
+  <g fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="30" y="30" width="540" height="290" rx="16"></rect>
+    <rect x="50" y="70" width="500" height="36" rx="8"></rect>
+    <line x1="70" y1="88" x2="150" y2="88"></line>
+    <circle cx="500" cy="88" r="8"></circle>
+    <circle cx="525" cy="88" r="8"></circle>
+    <circle cx="550" cy="88" r="8"></circle>
+    <rect x="60" y="130" width="160" height="20" rx="6"></rect>
+    <rect x="60" y="160" width="220" height="14" rx="6"></rect>
+    <rect x="60" y="180" width="200" height="14" rx="6"></rect>
+    <rect x="60" y="210" width="480" height="90" rx="10"></rect>
+  </g>
+</svg>

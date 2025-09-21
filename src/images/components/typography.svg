@@ -1,0 +1,6 @@
+<svg width="448" height="252" viewBox="0 0 448 252" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="446" height="250" rx="12" fill="none" stroke="#111827" stroke-width="2"></rect>
+  <text x="72" y="154" font-family="system-ui, -apple-system, Segoe UI, Roboto" font-weight="700" font-size="96" fill="#111827">T</text>
+  <rect x="156" y="116" width="220" height="10" rx="5" fill="#111827"></rect>
+  <rect x="156" y="140" width="180" height="8" rx="4" fill="#111827" opacity="0.6"></rect>
+</svg>

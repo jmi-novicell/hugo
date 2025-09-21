@@ -1,0 +1,216 @@
+<section class="max-w-6xl mx-auto mt-10 px-4">
+  <h2 class="text-2xl font-bold mb-4">Paletas primitivas</h2>
+  <div id="color-sections" class="space-y-10"></div>
+</section>
+
+<section class="max-w-6xl mx-auto mt-12">
+  <h2 class="text-2xl font-bold mb-4">Colores semánticos (tema)</h2>
+  <div class="grid md:grid-cols-2 gap-8">
+    <div>
+      <h3 class="font-semibold mb-3">Background</h3>
+      <div id="semantic-bg" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3"></div>
+    </div>
+    <div>
+      <h3 class="font-semibold mb-3">Text</h3>
+      <div id="semantic-text" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3"></div>
+    </div>
+    <div class="md:col-span-2">
+      <h3 class="font-semibold mb-3">Border</h3>
+      <div id="semantic-border" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3"></div>
+    </div>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto mt-12">
+  <h2 class="text-2xl font-bold mb-4">Spacing</h2>
+  <div>
+    <div id="spacing-grid" class="grid grid-cols-1 gap-3"></div>
+  </div>
+</section>
+
+
+<section class="max-w-6xl mx-auto mt-12">
+  <h2 class="text-2xl font-bold mb-4">Radius</h2>
+  <div>
+    <div id="radius-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3"></div>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto mt-12">
+  <h2 class="text-2xl font-bold mb-4">Border Widths</h2>
+  <div id="borderwidth-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3"></div>
+</section>
+
+<section class="max-w-6xl mx-auto py-10">
+  <h2 class="text-2xl font-bold mb-4">Tipography</h2>
+  <div class="mt-4 text-sm text-gray-600">
+    <div>Font family: <code id="font-family"></code></div>
+    <div>Line-height base: <code id="line-height"></code></div>
+  </div>
+</section>
+
+<style>
+  .token-swatch{border:1px solid var(--colors-border-border-subtle,#e5e7eb);overflow:hidden}
+  .token-swatch .box .token-swatch-box{height:64px}
+  .token-swatch .meta{padding:.5rem .75rem;font-size:.8rem}
+  .token-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace}
+</style>
+
+<script>
+  (function(){
+    const css = getComputedStyle(document.documentElement);
+    const read = n => (css.getPropertyValue(n)||'').trim();
+    const has  = n => read(n) !== '';
+  
+    // ---------- Paletas primitivas ----------
+    const families=['primary','secondary','gray','slate','zinc','neutral','stone','red','orange','yellow','green','teal','indigo','purple','pink','amber','lime','emerald','cyan','fuchsia','rose'];
+    const shades=['050','100','200','300','400','500','600','700','800','900','950'];
+    const $colors=document.getElementById('color-sections');
+  
+    families.forEach(fam=>{
+      const vars=shades.map(sh=>[`--colors-${fam}-${sh}`,`${fam}-${sh}`]).filter(([v])=>has(v));
+      if(!vars.length) return;
+      const wrap=document.createElement('div');
+      wrap.innerHTML=`<h3 class="font-semibold mb-2 capitalize">${fam}</h3><div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3"></div>`;
+      const grid=wrap.querySelector('.grid');
+      vars.forEach(([v,label])=>{
+        const val=read(v);
+        const card=document.createElement('div');
+        card.className='token-swatch';
+        card.innerHTML=`<div class="box"><div class="token-swatch-box" style="background:${val}"></div></div><div class="meta"><div class="token-mono">${v}</div><div class="text-gray-600">${val}</div></div>`;
+        grid.appendChild(card);
+      });
+      $colors.appendChild(wrap);
+    });
+  
+    // ---------- Semánticos ----------
+    const semantic={
+      bg:['bg-white','bg-secondary-soft','bg-secondary','bg-tertiary','bg-quaternary','bg-brand-softer','bg-brand-soft','bg-brand-medium','bg-brand','bg-brand-strong','bg-success-soft','bg-success','bg-danger-soft','bg-danger','bg-warning-soft','bg-warning'].map(k=>[`--colors-background-${k}`,k]),
+      text:['text-white','text-black','text-heading','text-body','text-body-soft','text-brand-soft','text-brand','text-brand-strong','text-success','text-danger','text-warning','text-yellow','text-info','text-disabled'].map(k=>[`--colors-text-${k}`,k]),
+      border:['border-soft','border-subtle-soft','border-subtle','border-base','border-base-strong','border-success','border-danger','border-warning','border-brand'].map(k=>[`--colors-border-${k}`,k]),
+    };
+  
+    function renderList(targetId,list,paint){
+      const target=document.getElementById(targetId);
+      list.forEach(([v,label])=>{
+        if(!has(v)) return;
+        const val=read(v);
+        const card=document.createElement('div');
+        card.className='token-swatch';
+        card.innerHTML=`<div class="box"><div class="token-swatch-box"></div></div><div class="meta"><div class="token-mono">${v}</div><div class="text-gray-600">${val}</div></div>`;
+        paint(card.querySelector('.box'),val);
+        target.appendChild(card);
+      });
+    }
+    renderList('semantic-bg',semantic.bg,(el,v)=>{el.style.background=v;});
+    renderList('semantic-text',semantic.text,(el,v)=>{el.style.background='white';el.style.color=v;el.style.display='grid';el.style.placeItems='center';el.querySelector('.token-swatch-box').textContent='Aa';});
+    renderList('semantic-border',semantic.border,(el,v)=>{el.style.background='white';el.style.border=`2px solid ${v}`;});
+  
+    // ---------- Meta tipográfica ----------
+    document.getElementById('font-family').textContent=read('--font-body')||read('--font-sans')||'system-ui';
+    document.getElementById('line-height').textContent=read('--typography-line-height-leading-none')||'normal';
+  
+    // ---------- Spacing (descubrimiento dinámico) ----------
+    const $spacing=document.getElementById('spacing-grid');
+  
+    // Recorremos TODAS las props del computed style y filtramos las que empiezan por --spacing-
+    const spacingVars=[];
+    for (let i=0;i<css.length;i++){
+      const name = css.item(i);
+      if (name && name.startsWith('--spacing-') && has(name)) spacingVars.push(name);
+    }
+    // Orden por valor “numérico” del sufijo (soporta 3-5 => 3.5)
+    const parseKey = n => {
+      const raw = n.replace('--spacing-','');
+      return parseFloat(raw.replace('-','.'));
+    };
+    spacingVars.sort((a,b)=>parseKey(a)-parseKey(b));
+  
+    spacingVars.forEach(v=>{
+      const val=read(v);
+      const card=document.createElement('div');
+      card.className='token-swatch';
+      card.innerHTML=`<div class="box" style="background:linear-gradient(90deg,#e5e7eb 50%,transparent 0) left/10px 100% repeat">
+                        <div class="token-swatch-box"></div>
+                      </div>
+                      <div class="meta">
+                        <div class="token-mono">${v}</div>
+                        <div class="text-gray-600">${val}</div>
+                      </div>`;
+      // ancho visible proporcional al spacing + margen fijo para etiqueta
+      card.querySelector('.box').style.width=`calc(${val} + 40px)`;
+      $spacing.appendChild(card);
+    });
+  
+    // ---------- Radius (prefijo correcto) ----------
+    const $radius=document.getElementById('radius-grid');
+  
+    // Similar: descubrimos cualquier --border-border-radius-*
+    const radiusVars=[];
+    for (let i=0;i<css.length;i++){
+      const name = css.item(i);
+      if (name && name.startsWith('--border-border-radius-') && has(name)) radiusVars.push(name);
+    }
+  
+    // Orden: primero por “tamaño” aproximado (px/rem → número), si empatan, alfabético
+    const parseSize = v => {
+      const val = read(v);
+      const m = /(-?\d*\.?\d+)/.exec(val);
+      return m ? parseFloat(m[1]) : -1;
+    };
+    radiusVars.sort((a,b)=>parseSize(a)-parseSize(b) || a.localeCompare(b));
+  
+    radiusVars.forEach(v=>{
+      const val=read(v);
+      const card=document.createElement('div');
+      card.className='token-swatch';
+      card.innerHTML=`<div class="box" style="background:var(--colors-background-bg-secondary,#f3f4f6); display:grid; place-items:center;">
+                        <div class="token-swatch-box" style="width:64px; height:64px; background:white; border:1px solid #e5e7eb"></div>
+                      </div>
+                      <div class="meta">
+                        <div class="token-mono">${v}</div>
+                        <div class="text-gray-600">${val}</div>
+                      </div>`;
+      // Aplicamos el radio al elemento visible
+      card.querySelector('.token-swatch-box').style.borderRadius=val;
+      $radius.appendChild(card);
+    });
+  
+    // Hint rápido si detectamos el bug de spacing-0
+    if (has('--spacing-0') && read('--spacing-0') !== '0rem') {
+      console.warn('[tokens] --spacing-0 no es 0rem. Valor actual:', read('--spacing-0'));
+    }
+
+    // ---------- Border widths ----------
+  const $bw = document.getElementById('borderwidth-grid');
+  const bwVars = [];
+  for (let i=0;i<css.length;i++){
+    const name = css.item(i);
+    if (name && name.startsWith('--border-border-width-') && has(name)) {
+      bwVars.push(name);
+    }
+  }
+
+  const parseBorderSize = v => {
+    const val = read(v);
+    const m = /(-?\d*\.?\d+)/.exec(val);
+    return m ? parseFloat(m[1]) : -1;
+  };
+  bwVars.sort((a,b)=>parseBorderSize(a)-parseBorderSize(b) || a.localeCompare(b));
+
+  bwVars.forEach(v=>{
+    const val=read(v);
+    const card=document.createElement('div');
+    card.className='token-swatch';
+    card.innerHTML=`
+      <div class="box" style="background:white; display:grid; place-items:center;">
+        <div class="token-swatch-box" style="width:64px; height:64px; border:${val} solid black;"></div>
+      </div>
+      <div class="meta">
+        <div class="token-mono">${v}</div>
+        <div class="text-gray-600">${val}</div>
+      </div>`;
+    $bw.appendChild(card);
+  });
+})();
+</script>  

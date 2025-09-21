@@ -1,0 +1,687 @@
+{
+    "pages": [
+        {
+            "name": "Home",
+            "svgSrc": "/images/pages/home/home.svg",
+            "svgDarkSrc": "/images/pages/home/home-dark.svg",
+            "slug": "/pages/home/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Product Generic",  
+            "svgSrc": "/images/pages/producto/generic.svg",
+            "svgDarkSrc": "/images/pages/producto/generic-dark.svg",
+            "slug": "/pages/producto/generic/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Product Single",
+            "svgSrc": "/images/pages/producto/single.svg",
+            "svgDarkSrc": "/images/pages/producto/single-dark.svg",
+            "slug": "/pages/producto/single/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Formacion Generic",
+            "svgSrc": "/images/pages/formacion/generic.svg",
+            "svgDarkSrc": "/images/pages/formacion/generic-dark.svg",
+            "slug": "/pages/formacion/generic/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Formacion Individual",
+            "svgSrc": "/images/pages/formacion/single.svg",
+            "svgDarkSrc": "/images/pages/formacion/single-dark.svg",
+            "slug": "/pages/formacion/single/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Formacion Webinar",
+            "svgSrc": "/images/pages/formacion/webinar.svg",
+            "svgDarkSrc": "/images/pages/formacion/webinar-dark.svg",
+            "slug": "/pages/formacion/webinar/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Especialista",
+            "svgSrc": "/images/pages/especialista/paso-0.svg",
+            "svgDarkSrc": "/images/pages/especialista/paso-0-dark.svg",
+            "slug": "/pages/especialista/paso-0/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Especialista",
+            "svgSrc": "/images/pages/especialista/paso-1.svg",
+            "svgDarkSrc": "/images/pages/especialista/paso-1-dark.svg",
+            "slug": "/pages/especialista/paso-1/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Especialista",
+            "svgSrc": "/images/pages/especialista/paso-2.svg",
+            "svgDarkSrc": "/images/pages/especialista/paso-2-dark.svg",
+            "slug": "/pages/especialista/paso-2/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Especialista",
+            "svgSrc": "/images/pages/especialista/paso-3.svg",
+            "svgDarkSrc": "/images/pages/especialista/paso-3-dark.svg",
+            "slug": "/pages/especialista/paso-3/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Especialista",
+            "svgSrc": "/images/pages/especialista/paso-4.svg",
+            "svgDarkSrc": "/images/pages/especialista/paso-4-dark.svg",
+            "slug": "/pages/especialista/paso-4/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Especialista",
+            "svgSrc": "/images/pages/especialista/paso-5.svg",
+            "svgDarkSrc": "/images/pages/especialista/paso-5-dark.svg",
+            "slug": "/pages/especialista/paso-5/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Especialista",
+            "svgSrc": "/images/pages/especialista/paso-6.svg",
+            "svgDarkSrc": "/images/pages/especialista/paso-6-dark.svg",
+            "slug": "/pages/especialista/paso-6/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Noticias General",
+            "svgSrc": "/images/pages/noticias/generic.svg",
+            "svgDarkSrc": "/images/pages/noticias/generic-dark.svg",
+            "slug": "/pages/noticias/generic/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Noticias Individual",
+            "svgSrc": "/images/pages/noticias/single.svg",
+            "svgDarkSrc": "/images/pages/noticias/single-dark.svg",
+            "slug": "/pages/noticias/single/",
+            "classes": "w-56"
+        },
+        {
+            "name": "VetSICS General",
+            "svgSrc": "/images/pages/vetsics/generic.svg",
+            "svgDarkSrc": "/images/pages/vetsics/generic-dark.svg",
+            "slug": "/pages/vetsics/generic/",
+            "classes": "w-56"
+        },
+        {
+            "name": "VetSICS Individual",
+            "svgSrc": "/images/pages/vetsics/single.svg",
+            "svgDarkSrc": "/images/pages/vetsics/single-dark.svg",
+            "slug": "/pages/vetsics/single/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Equipo Generic",
+            "svgSrc": "/images/pages/equipo/generic.svg",
+            "svgDarkSrc": "/images/pages/equipo/generic-dark.svg",
+            "slug": "/pages/equipo/generic/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Equipo Single",
+            "svgSrc": "/images/pages/equipo/single.svg",
+            "svgDarkSrc": "/images/pages/equipo/single-dark.svg",
+            "slug": "/pages/equipo/single/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Contacto",
+            "svgSrc": "/images/pages/contacto/generic.svg",
+            "svgDarkSrc": "/images/pages/contacto/generic-dark.svg",
+            "slug": "/pages/contacto/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Agency Landing",
+            "svgSrc": "/images/components/agency.svg",
+            "svgDarkSrc": "/images/components/agency-dark.svg",
+            "slug": "/pages/landing/agency/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Mobile App Landing",
+            "svgSrc": "/images/components/mobile.svg",
+            "svgDarkSrc": "/images/components/mobile-dark.svg",
+            "slug": "/pages/landing/mobile-application/",
+            "classes": "w-52"
+        },
+        {
+            "name": "Digital Product Landing",
+            "svgSrc": "/images/components/digital-product.svg",
+            "svgDarkSrc": "/images/components/digital-product-dark.svg",
+            "slug": "/pages/landing/digital-product/",
+            "classes": "w-56"
+        },
+        {
+            "name": "SaaS Product Landing",
+            "svgSrc": "/images/components/saas.svg",
+            "svgDarkSrc": "/images/components/saas-dark.svg",
+            "slug": "/pages/landing/saas/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Open-source Project Landing",
+            "svgSrc": "/images/components/open-source.svg",
+            "svgDarkSrc": "/images/components/open-source-dark.svg",
+            "slug": "/pages/landing/open-source/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Pre-launch Landing",
+            "svgSrc": "/images/components/pre-launch.svg",
+            "svgDarkSrc": "/images/components/pre-launch-dark.svg",
+            "slug": "/pages/landing/pre-launch/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Physical Product Landing",
+            "svgSrc": "/images/components/physical-product.svg",
+            "svgDarkSrc": "/images/components/physical-product-dark.svg",
+            "slug": "/pages/landing/physical-product/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Crypto Landing",
+            "svgSrc": "/images/components/crypto.svg",
+            "svgDarkSrc": "/images/components/crypto-dark.svg",
+            "slug": "/pages/landing/crypto/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Event Schedule Landing",
+            "svgSrc": "/images/components/event.svg",
+            "svgDarkSrc": "/images/components/event-dark.svg",
+            "slug": "/pages/landing/event/",
+            "classes": "w-56"
+        },
+        {
+            "name": "NGO Presentation Landing",
+            "svgSrc": "/images/components/ngo.svg",
+            "svgDarkSrc": "/images/components/ngo-dark.svg",
+            "slug": "/pages/landing/ngo/",
+            "classes": "w-56"
+        },
+        {
+            "name": "About page with feature list",
+            "svgSrc": "/images/components/about-1.svg",
+            "svgDarkSrc": "/images/components/about-1-dark.svg",
+            "slug": "/pages/about/about-1/",
+            "classes": "w-56"
+        },
+        {
+            "name": "About page with video",
+            "svgSrc": "/images/components/about-2.svg",
+            "svgDarkSrc": "/images/components/about-2-dark.svg",
+            "slug": "/pages/about/about-2/",
+            "classes": "w-56"
+        },
+        {
+            "name": "About page with statistics",
+            "svgSrc": "/images/components/about-3.svg",
+            "svgDarkSrc": "/images/components/about-3-dark.svg",
+            "slug": "/pages/about/about-3/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Services page with icon features",
+            "svgSrc": "/images/components/services-1.svg",
+            "svgDarkSrc": "/images/components/services-1-dark.svg",
+            "slug": "/pages/services/services-1/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Services page with image content",
+            "svgSrc": "/images/components/services-2.svg",
+            "svgDarkSrc": "/images/components/services-2-dark.svg",
+            "slug": "/pages/services/services-2/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Services page with image cards",
+            "svgSrc": "/images/components/services-3.svg",
+            "svgDarkSrc": "/images/components/services-3-dark.svg",
+            "slug": "/pages/services/services-3/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Services page with statistics and FAQ",
+            "svgSrc": "/images/components/services-4.svg",
+            "svgDarkSrc": "/images/components/services-4-dark.svg",
+            "slug": "/pages/services/services-4/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Team page with hover cards",
+            "svgSrc": "/images/components/team-1.svg",
+            "svgDarkSrc": "/images/components/team-1-dark.svg",
+            "slug": "/pages/team/team-1/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Team page with profile cards",
+            "svgSrc": "/images/components/team-2.svg",
+            "svgDarkSrc": "/images/components/team-2-dark.svg",
+            "slug": "/pages/team/team-2/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Team page with masonry grid",
+            "svgSrc": "/images/components/team-3.svg",
+            "svgDarkSrc": "/images/components/team-3-dark.svg",
+            "slug": "/pages/team/team-3/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Team page with outline cards",
+            "svgSrc": "/images/components/team-4.svg",
+            "svgDarkSrc": "/images/components/team-4-dark.svg",
+            "slug": "/pages/team/team-4/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Pricing page with single plan",
+            "svgSrc": "/images/components/pricing-1.svg",
+            "svgDarkSrc": "/images/components/pricing-1-dark.svg",
+            "slug": "/pages/pricing/pricing-1/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Pricing page with three plans",
+            "svgSrc": "/images/components/pricing-2.svg",
+            "svgDarkSrc": "/images/components/pricing-2-dark.svg",
+            "slug": "/pages/pricing/pricing-2/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Pricing page with price toggle",
+            "svgSrc": "/images/components/pricing-3.svg",
+            "svgDarkSrc": "/images/components/pricing-3-dark.svg",
+            "slug": "/pages/pricing/pricing-3/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Pricing page with comparison table",
+            "svgSrc": "/images/components/pricing-4.svg",
+            "svgDarkSrc": "/images/components/pricing-4-dark.svg",
+            "slug": "/pages/pricing/pricing-4/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Contact page with search",
+            "svgSrc": "/images/components/contact-1.svg",
+            "svgDarkSrc": "/images/components/contact-1-dark.svg",
+            "slug": "/pages/contact/contact-1/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Contact page with FAQ",
+            "svgSrc": "/images/components/contact-2.svg",
+            "svgDarkSrc": "/images/components/contact-2-dark.svg",
+            "slug": "/pages/contact/contact-2/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Contact page with background",
+            "svgSrc": "/images/components/contact-3.svg",
+            "svgDarkSrc": "/images/components/contact-3-dark.svg",
+            "slug": "/pages/contact/contact-3/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Contact page with options",
+            "svgSrc": "/images/components/contact-4.svg",
+            "svgDarkSrc": "/images/components/contact-4-dark.svg",
+            "slug": "/pages/contact/contact-4/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Blog Landing Page",
+            "svgSrc": "/images/components/blog.svg",
+            "svgDarkSrc": "/images/components/blog-dark.svg",
+            "slug": "/pages/blog/homepage/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Blog Article Page",
+            "svgSrc": "/images/components/article.svg",
+            "svgDarkSrc": "/images/components/article-dark.svg",
+            "slug": "/pages/blog/article/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Testimonials page with statistics",
+            "svgSrc": "/images/components/testimonials-1.svg",
+            "svgDarkSrc": "/images/components/testimonials-1-dark.svg",
+            "slug": "/pages/testimonials/testimonials-1/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Testimonials page with cards",
+            "svgSrc": "/images/components/testimonials-2.svg",
+            "svgDarkSrc": "/images/components/testimonials-2-dark.svg",
+            "slug": "/pages/testimonials/testimonials-2/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Project Showcase page",
+            "svgSrc": "/images/components/portfolio-1.svg",
+            "svgDarkSrc": "/images/components/portfolio-1-dark.svg",
+            "slug": "/pages/portfolio/project-showcase/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Login page with feature list",
+            "svgSrc": "/images/components/login-1.svg",
+            "svgDarkSrc": "/images/components/login-1-dark.svg",
+            "slug": "/pages/authentication/login-1/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Login page with illustration",
+            "svgSrc": "/images/components/login-2.svg",
+            "svgDarkSrc": "/images/components/login-2-dark.svg",
+            "slug": "/pages/authentication/login-2/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Login page with background image",
+            "svgSrc": "/images/components/login-3.svg",
+            "svgDarkSrc": "/images/components/login-3-dark.svg",
+            "slug": "/pages/authentication/login-3/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Register page with feature list",
+            "svgSrc": "/images/components/register-1.svg",
+            "svgDarkSrc": "/images/components/register-1-dark.svg",
+            "slug": "/pages/authentication/register-1/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Register page with illustration",
+            "svgSrc": "/images/components/register-2.svg",
+            "svgDarkSrc": "/images/components/register-2-dark.svg",
+            "slug": "/pages/authentication/register-2/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Register page with background image",
+            "svgSrc": "/images/components/register-3.svg",
+            "svgDarkSrc": "/images/components/register-3-dark.svg",
+            "slug": "/pages/authentication/register-3/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Forgot password with feature list",
+            "svgSrc": "/images/components/forgot-password-1.svg",
+            "svgDarkSrc": "/images/components/forgot-password-1-dark.svg",
+            "slug": "/pages/authentication/forgot-password-1/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Forgot password with illustration",
+            "svgSrc": "/images/components/forgot-password-2.svg",
+            "svgDarkSrc": "/images/components/forgot-password-2-dark.svg",
+            "slug": "/pages/authentication/forgot-password-2/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Forgot password with background image",
+            "svgSrc": "/images/components/forgot-password-3.svg",
+            "svgDarkSrc": "/images/components/forgot-password-3-dark.svg",
+            "slug": "/pages/authentication/forgot-password-3/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Reset password with feature list",
+            "svgSrc": "/images/components/reset-password-1.svg",
+            "svgDarkSrc": "/images/components/reset-password-1-dark.svg",
+            "slug": "/pages/authentication/reset-password-1/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Reset password with illustration",
+            "svgSrc": "/images/components/reset-password-2.svg",
+            "svgDarkSrc": "/images/components/reset-password-2-dark.svg",
+            "slug": "/pages/authentication/reset-password-2/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Reset password with background image",
+            "svgSrc": "/images/components/reset-password-3.svg",
+            "svgDarkSrc": "/images/components/reset-password-3-dark.svg",
+            "slug": "/pages/authentication/reset-password-3/",
+            "classes": "w-56"
+        },
+        {
+            "name": "404 page with search bar",
+            "svgSrc": "/images/components/404-1.svg",
+            "svgDarkSrc": "/images/components/404-1-dark.svg",
+            "slug": "/pages/status/404-1/",
+            "classes": "w-56"
+        },
+        {
+            "name": "404 page with illustration",
+            "svgSrc": "/images/components/404-2.svg",
+            "svgDarkSrc": "/images/components/404-2-dark.svg",
+            "slug": "/pages/status/404-2/",
+            "classes": "w-56"
+        },
+        {
+            "name": "404 page with homepage button",
+            "svgSrc": "/images/components/404-3.svg",
+            "svgDarkSrc": "/images/components/404-3-dark.svg",
+            "slug": "/pages/status/404-3/",
+            "classes": "w-56"
+        },
+        {
+            "name": "500 page with illustration",
+            "svgSrc": "/images/components/500-1.svg",
+            "svgDarkSrc": "/images/components/500-1-dark.svg",
+            "slug": "/pages/status/500-1/",
+            "classes": "w-56"
+        },
+        {
+            "name": "500 page with background image",
+            "svgSrc": "/images/components/500-2.svg",
+            "svgDarkSrc": "/images/components/500-2-dark.svg",
+            "slug": "/pages/status/500-2/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Legal page with sidebar",
+            "svgSrc": "/images/components/terms-1.svg",
+            "svgDarkSrc": "/images/components/terms-1-dark.svg",
+            "slug": "/pages/legal/terms-1/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Legal page with contact button",
+            "svgSrc": "/images/components/terms-2.svg",
+            "svgDarkSrc": "/images/components/terms-2-dark.svg",
+            "slug": "/pages/legal/terms-2/",
+            "classes": "w-56"
+        }
+    ],
+    "components": [
+        {
+            "name": "Pages",
+            "svgSrc": "/images/components/pages.svg",
+            "svgDarkSrc": "/images/components/pages-dark.svg",
+            "slug": "/pages/",
+            "classes": "w-56"
+        },
+        {
+            "name": "UI Elements",
+            "svgSrc": "/images/components/components.svg",
+            "svgDarkSrc": "/images/components/components-dark.svg",
+            "slug": "/components/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Design Tokens",
+            "svgSrc": "/images/components/tokens.svg",
+            "svgDarkSrc": "/images/components/tokens-dark.svg",
+            "slug": "/tokens/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Buttons",
+            "svgSrc": "/images/components/buttons.svg",
+            "svgDarkSrc": "/images/components/buttons-dark.svg",
+            "slug": "/buttons/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Forms",
+            "svgSrc": "/images/components/forms.svg",
+            "svgDarkSrc": "/images/components/forms-dark.svg",
+            "slug": "/forms/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Typography",
+            "svgSrc": "/images/components/typography.svg",
+            "svgDarkSrc": "/images/components/typography-dark.svg",
+            "slug": "/typography/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Cards",
+            "svgSrc": "/images/components/cards.svg",
+            "svgDarkSrc": "/images/components/cards-dark.svg",
+            "slug": "/cards/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Icons",
+            "svgSrc": "/images/components/icons.svg",
+            "svgDarkSrc": "/images/components/icons-dark.svg",
+            "slug": "/icons/",
+            "classes": "w-56"
+        }
+    ],
+    "ui": [
+        {
+            "name": "PreHeader",
+            "svgSrc": "/images/components/preheader.svg",
+            "svgDarkSrc": "/images/components/preheader-dark.svg",
+            "slug": "/components/preheader/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Header",
+            "svgSrc": "/images/components/header.svg",
+            "svgDarkSrc": "/images/components/header-dark.svg",
+            "slug": "/components/header/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Hero",
+            "svgSrc": "/images/components/hero.svg",
+            "svgDarkSrc": "/images/components/hero-dark.svg",
+            "slug": "/components/hero/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Hero Block",
+            "svgSrc": "/images/components/hero-block.svg",
+            "svgDarkSrc": "/images/components/hero-block-dark.svg",
+            "slug": "/components/hero-block/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Features",
+            "svgSrc": "/images/components/features.svg",
+            "svgDarkSrc": "/images/components/features-dark.svg",
+            "slug": "/components/features/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Steppers Navigation",
+            "svgSrc": "/images/components/steppers-navigation.svg",
+            "svgDarkSrc": "/images/components/steppers-navigation-dark.svg",
+            "slug": "/components/steppers-navigation/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Steppers",
+            "svgSrc": "/images/components/steppers.svg",
+            "svgDarkSrc": "/images/components/steppers-dark.svg",
+            "slug": "/components/steppers/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Customer Logos",
+            "svgSrc": "/images/components/customer-logos.svg",
+            "svgDarkSrc": "/images/components/customer-logos-dark.svg",
+            "slug": "/components/customer-logos/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Blog",
+            "svgSrc": "/images/components/blog/blog.svg",
+            "svgDarkSrc": "/images/components/blog/blog-dark.svg",
+            "slug": "/components/blog/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Blog Posts with Featured Image",
+            "svgSrc": "/images/components/blog-posts-with-featured-image.svg",
+            "svgDarkSrc": "/images/components/blog-posts-with-featured-image-dark.svg",
+            "slug": "/components/blog-posts-with-featured-image/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Kanban",
+            "svgSrc": "/images/components/kanban.svg",
+            "svgDarkSrc": "/images/components/kanban-dark.svg",
+            "slug": "/components/kanban/",
+            "classes": "w-56"
+        },  
+        {
+            "name": "Products Block",
+            "svgSrc": "/images/components/products.svg",
+            "svgDarkSrc": "/images/components/products-dark.svg",
+            "slug": "/components/products-block/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Products Catalog",
+            "svgSrc": "/images/components/product-catalog.svg",
+            "svgDarkSrc": "/images/components/product-catalog-dark.svg",
+            "slug": "/components/products-catalog/",
+            "classes": "w-56"
+        },
+        {
+            "name": "CTA Section Left",
+            "svgSrc": "/images/components/cta-section.svg",
+            "svgDarkSrc": "/images/components/cta-section-dark.svg",
+            "slug": "/components/cta-section/cta-section-left/",
+            "classes": "w-56"
+        },
+        {
+            "name": "CTA Section Right",
+            "svgSrc": "/images/components/cta-section.svg",
+            "svgDarkSrc": "/images/components/cta-section-dark.svg",
+            "slug": "/components/cta-section/cta-section-right/",
+            "classes": "w-56"
+        },
+        {
+            "name": "Footer",
+            "svgSrc": "/images/components/footer.svg",
+            "svgDarkSrc": "/images/components/footer-dark.svg",
+            "slug": "/components/footer/",
+            "classes": "w-56"
+        }
+    ]
+}

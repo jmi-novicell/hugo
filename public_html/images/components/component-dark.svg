@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="350" viewBox="0 0 600 350" role="img" aria-label="Placeholder (dark)">
+  <g fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="30" y="30" width="540" height="290" rx="16"></rect>
+    <rect x="100" y="85" width="400" height="180" rx="12"></rect>
+    <line x1="120" y1="105" x2="480" y2="245"></line>
+    <line x1="480" y1="105" x2="120" y2="245"></line>
+  </g>
+</svg>

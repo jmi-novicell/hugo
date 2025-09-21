@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="350" viewBox="0 0 600 350" role="img" aria-label="Customer logos (light)">
+  <g fill="none" stroke="#e5e7eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- marco -->
+    <rect x="30" y="30" width="540" height="290" rx="16"></rect>
+    <!-- título -->
+    <line x1="60" y1="80" x2="260" y2="80"></line>
+    <line x1="60" y1="100" x2="220" y2="100"></line>
+    <!-- grid de logos (2 filas x 6) -->
+    <!-- fila 1 -->
+    <rect x="60" y="140" width="70" height="40" rx="8"></rect>
+    <rect x="140" y="140" width="70" height="40" rx="8"></rect>
+    <rect x="220" y="140" width="70" height="40" rx="8"></rect>
+    <rect x="300" y="140" width="70" height="40" rx="8"></rect>
+    <rect x="380" y="140" width="70" height="40" rx="8"></rect>
+    <rect x="460" y="140" width="70" height="40" rx="8"></rect>
+    <!-- fila 2 -->
+    <rect x="60" y="200" width="70" height="40" rx="8"></rect>
+    <rect x="140" y="200" width="70" height="40" rx="8"></rect>
+    <rect x="220" y="200" width="70" height="40" rx="8"></rect>
+    <rect x="300" y="200" width="70" height="40" rx="8"></rect>
+    <rect x="380" y="200" width="70" height="40" rx="8"></rect>
+    <rect x="460" y="200" width="70" height="40" rx="8"></rect>
+  </g>
+</svg>

@@ -1,0 +1,264 @@
+<header class="relative shadow-md min-h-[125px]">
+    <!-- Badge visible sólo en desarrollo/demo -->
+    <span class="absolute top-2 right-4 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded z-50">OLD</span>
+    <nav id="mainNavbar" data-sticky="false" class="bg-white border-gray-200 fixed w-full z-40 top-0 left-0
+            data-[sticky=true]:bg-white data-[sticky=true]:border-b">
+        <div class="logo-container mx-auto max-w-screen-xl">
+            <div class="logo-wrapper relative left-[26px]">
+                <a href="{{"/" | relURL }}" class="flex items-center absolute left-[-26px] top-[20px] z-[2]">
+                    <img src="/images/logos/logo-fatro.svg" class="w-[129px] h-[89px] mr-3" alt="Fatro Logo" />
+                    <span class="sr-only">Fatro</span>
+                </a>
+            </div>
+        </div>
+        <div class="flex flex-wrap justify-between items-center mx-auto max-w-screen-xl">
+            <div class="flex items-center lg:order-2">
+                <!-- Toggle tema -->
+                <button id="themeToggle" data-tooltip-target="tooltip-toggle" type="button" class="text-gray-500 focus:outline-none focus:ring-4 focus:ring-gray-200
+                  rounded-lg text-sm p-2.5 mr-2.5" aria-label="Cambiar tema">
+                </button>
+                <div id="tooltip-toggle" role="tooltip" class="absolute z-10 invisible inline-block px-3 py-2 text-sm font-medium text-white
+                  transition-opacity duration-300 bg-gray-900 rounded-lg shadow-sm opacity-0 tooltip">
+                    Toggle dark mode
+                    <div class="tooltip-arrow" data-popper-arrow></div>
+                </div>
+                <!-- Auth & social -->
+                <div class="flex items-center">
+                    <a href="#" class="text-sm font-medium text-primary-600 hover:underline">Login</a>
+                    <span class="mr-0 ml-2 w-px h-5 bg-gray-200 lg:inline lg:mr-3 lg:ml-5"></span>
+                    <a href="#" aria-label="Facebook" class="inline-flex items-center p-2 text-sm font-medium text-gray-500 rounded-lg  hover:bg-gray-50">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z" /></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram" class="inline-flex items-center p-2 text-sm font-medium text-gray-500 rounded-lg  hover:bg-gray-50">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z" /></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter" class="inline-flex items-center p-2 text-sm font-medium text-gray-500 rounded-lg  hover:bg-gray-50">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z" /></svg>
+                    </a>
+                    <a href="#" aria-label="TikTok" class="inline-flex items-center p-2 text-sm font-medium text-gray-500 rounded-lg  hover:bg-gray-50">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z" /></svg>
+                    </a>
+                </div>
+                <!-- Botones drawer / mobile -->
+                {{ $drawer := .Page.Params.drawer | default "none" }}
+
+                {{ if eq $drawer "pages" }}
+                    <button
+                        data-drawer-target="drawer-navigation"
+                        data-drawer-show="drawer-navigation"
+                        aria-controls="drawer-navigation"
+                        class="inline-flex items-center text-black border-black border-2 bg-primary-700 hover:bg-primary-800 focus:ring-4 focus:ring-primary-300
+                            font-medium rounded-lg text-sm px-4 lg:px-5 py-2 lg:py-2.5 mr-2 lg:mr-0 focus:outline-none cursor-pointer">
+                        <svg class="w-3.5 h-3.5 mr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 20">
+                        <path d="M16 14V2a2 2 0 0 0-2-2H2a2 2 0 0 0-2 2v15a3 3 0 0 0 3 3h12a1 1 0 0 0 0-2h-1v-2a2 2 0 0 0 2-2ZM4 2h2v12H4V2Zm8 16H3a1 1 0 0 1 0-2h9v2Z" />
+                        </svg>
+                        View pages
+                    </button>
+                {{ else if eq $drawer "components" }}
+                    <button
+                        data-drawer-target="drawer-ui-components"
+                        data-drawer-show="drawer-ui-components"
+                        aria-controls="drawer-ui-components"
+                        class="inline-flex items-center text-black border-black border-2 bg-primary-700 hover:bg-primary-800 focus:ring-4 focus:ring-primary-300
+                            font-medium rounded-lg text-sm px-4 lg:px-5 py-2 lg:py-2.5 mr-2 lg:mr-0 focus:outline-none cursor-pointer">
+                        <svg class="w-3.5 h-3.5 mr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 20">
+                        <path d="M16 14V2a2 2 0 0 0-2-2H2a2 2 0 0 0-2 2v15a3 3 0 0 0 3 3h12a1 1 0 0 0 0-2h-1v-2a2 2 0 0 0 2-2ZM4 2h2v12H4V2Zm8 16H3a1 1 0 0 1 0-2h9v2Z" />
+                        </svg>
+                        View components
+                    </button>
+                {{ else if eq $drawer "both" }}
+                    <div class="flex gap-2">
+                        <button
+                        data-drawer-target="drawer-navigation"
+                        data-drawer-show="drawer-navigation"
+                        aria-controls="drawer-navigation"
+                        class="inline-flex items-center text-black border-black border-2 bg-primary-700 hover:bg-primary-800 focus:ring-4 focus:ring-primary-300
+                                font-medium rounded-lg text-sm px-4 py-2 focus:outline-none cursor-pointer">
+                        View pages
+                        </button>
+                        <button
+                        data-drawer-target="drawer-ui-components"
+                        data-drawer-show="drawer-ui-components"
+                        aria-controls="drawer-ui-components"
+                        class="inline-flex items-center text-black border-black border-2 bg-primary-700 hover:bg-primary-800 focus:ring-4 focus:ring-primary-300
+                                font-medium rounded-lg text-sm px-4 py-2 focus:outline-none cursor-pointer">
+                        View components
+                        </button>
+                    </div>
+                {{ end }}
+            </div>
+            <!-- Menú principal -->
+            <div class="fatro-menu relative hidden justify-between items-center w-full lg:flex lg:w-auto lg:order-1
+                bg-gray-800 lg:bg-gray-800 lg: mt-2 lg:mt-0 pl-40 pr-4" id="mobile-menu-2">
+                <ul class="flex flex-col rounded-lg font-medium lg:flex-row lg:space-x-8 py-4">
+                    <li>
+                        <a href="{{"pages/" | relURL }}" class="block py-2 pr-4 pl-3 text-white border-b border-gray-100 hover:bg-gray-100
+                       lg:hover:bg-transparent lg:border-0 lg:hover:text-primary-700 lg:p-0 
+                       
+                         text-sm" aria-current="page">Home</a>
+                    </li>
+                    <li>
+                        <a href="{{"pages/services/services-1/" | relURL }}" class="block py-2 pr-4 pl-3 text-white border-b border-gray-100 hover:bg-gray-100
+                       lg:hover:bg-transparent lg:border-0 lg:hover:text-primary-700 lg:p-0 
+                       
+                         text-sm">Services</a>
+                    </li>
+                    <li>
+                        <a href="{{"pages/about/about-1/" | relURL }}" class="block py-2 pr-4 pl-3 text-white border-b border-gray-100 hover:bg-gray-100
+                       lg:hover:bg-transparent lg:border-0 lg:hover:text-primary-700 lg:p-0 
+                       
+                         text-sm">About</a>
+                    </li>
+                    <li>
+                        <a href="{{"pages/pricing/pricing-1/" | relURL }}" class="block py-2 pr-4 pl-3 text-white border-b border-gray-100 hover:bg-gray-100
+                       lg:hover:bg-transparent lg:border-0 lg:hover:text-primary-700 lg:p-0 
+                       
+                         text-sm">Pricing</a>
+                    </li>
+                    <li>
+                        <a href="{{"pages/team/team-1/" | relURL }}" class="block py-2 pr-4 pl-3 text-white border-b border-gray-100 hover:bg-gray-100
+                       lg:hover:bg-transparent lg:border-0 lg:hover:text-primary-700 lg:p-0 
+                       
+                         text-sm">Team</a>
+                    </li>
+                    <li>
+                        <a href="{{"pages/blog/homepage/" | relURL }}" class="block py-2 pr-4 pl-3 text-white hover:bg-gray-100
+                       lg:hover:bg-transparent lg:hover:text-primary-700 lg:p-0 
+                       
+                         text-sm">Blog</a>
+                    </li>
+                    <li>
+                        <a href="{{"pages/contact/contact-1/" | relURL }}" class="block py-2 pr-4 pl-3 text-white hover:bg-gray-100
+                       lg:hover:bg-transparent lg:hover:text-primary-700 lg:p-0 
+                       
+                         text-sm">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- Barra dinámica -->
+        <div class="dynamic-nav">
+            <nav class="bg-white border-gray-200 border-y py-4">
+                <div class="grid mx-auto max-w-screen-xl lg:grid-cols-2">
+                    <!-- Buscador -->
+                    <form class="flex mb-4 lg:order-2 lg:mb-0" role="search">
+                        <label for="search-dropdown" class="sr-only">Buscar</label>
+                        <button id="dropdown-button" data-dropdown-toggle="dropdown" class="hidden md:inline-flex flex-shrink-0 z-10 items-center py-2.5 px-4 text-sm font-medium text-center
+                      text-gray-900 bg-gray-100 border border-gray-200 rounded-l-lg hover:bg-gray-200
+                      focus:ring-4 focus:outline-none focus:ring-gray-100" type="button">
+                            Todos los contenidos
+                            <svg class="ml-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" /></svg>
+                        </button>
+                        <div id="dropdown" class="hidden z-10 w-44 bg-white rounded divide-y divide-gray-100 shadow-sm">
+                            <ul class="py-1 text-sm text-gray-700" aria-labelledby="dropdown-button">
+                                <li><button type="button" class="inline-flex py-2 px-4 w-full hover:bg-gray-100">Productos</button></li>
+                                <li><button type="button" class="inline-flex py-2 px-4 w-full hover:bg-gray-100">Webinars</button></li>
+                                <li><button type="button" class="inline-flex py-2 px-4 w-full hover:bg-gray-100">Formaciones</button></li>
+                                <li><button type="button" class="inline-flex py-2 px-4 w-full hover:bg-gray-100">Noticias</button></li>
+                            </ul>
+                        </div>
+                        <div class="relative w-full">
+                            <input type="search" id="search-dropdown" class="block p-2.5 w-full z-20 text-sm text-gray-900 bg-gray-50 rounded-lg md:rounded-l-none
+                        md:border-l-0 border border-gray-300 focus:ring-primary-500 focus:border-primary-500" placeholder="Search anything..." required />
+                            <button type="submit" class="absolute top-0 right-0 p-2.5 text-sm font-medium text-black bg-primary-700 rounded-r-lg
+                        border border-primary-700 hover:bg-primary-800 focus:ring-4 focus:outline-none
+                        focus:ring-primary-300" aria-label="Buscar">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+                            </button>
+                        </div>
+                    </form>
+                    <!-- Links superiores -->
+                    <div class="flex items-center pl-40 lg:order-1">
+                        <ul class="flex flex-row mt-0 space-x-8 text-sm font-medium">
+                            <li><a href="#" class="text-gray-900 hover:text-primary-600" aria-current="page">Home</a></li>
+                            <li>
+                                <button id="dropdown-button-megamenu" data-collapse-toggle="megamenu" class="cursor-pointer flex justify-between items-center w-full font-medium
+                           md:p-0 md:w-auto text-black 
+                          hover:text-primary-500">
+                                    Company
+                                    <svg class="ml-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" /></svg>
+                                </button>
+                            </li>
+                            <li><a href="#" class="text-gray-900 hover:text-primary-600">Marketplace</a></li>
+                            <li><a href="#" class="hidden text-gray-900 hover:text-primary-600 md:inline">Resources</a></li>
+                            <li><a href="#" class="hidden text-gray-900 hover:text-primary-600 md:inline">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            <!-- Mega menú -->
+            <nav id="megamenu" class="bg-white border-b border-gray-200 hidden">
+                <div class="grid py-4 mx-auto max-w-screen-xl text-gray-900 md:grid-cols-2 lg:grid-cols-6">
+                    <ul class="col-span-2 lg:col-span-2">
+                        <li>
+                            <a href="#" class="flex p-3 rounded-lg hover:bg-gray-50">
+                                <div>
+                                    <div class="font-semibold">Online Stores</div>
+                                    <span class="text-sm font-light text-gray-500">Connect with third-party tools that you're already using.</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex p-3 rounded-lg hover:bg-gray-50">
+                                <div>
+                                    <div class="font-semibold">Segmentation</div>
+                                    <span class="text-sm font-light text-gray-500">Connect with third-party tools that you're already using.</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex p-3 rounded-lg hover:bg-gray-50">
+                                <div>
+                                    <div class="font-semibold">Marketing CRM</div>
+                                    <span class="text-sm font-light text-gray-500">Connect with third-party tools that you're already using.</span>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                    <ul class="col-span-2 lg:col-span-2">
+                        <li>
+                            <a href="#" class="flex p-3 rounded-lg hover:bg-gray-50">
+                                <div>
+                                    <div class="font-semibold">Audience Management</div>
+                                    <span class="text-sm font-light text-gray-500">Connect with third-party tools that you're already using.</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex p-3 rounded-lg hover:bg-gray-50">
+                                <div>
+                                    <div class="font-semibold">Creative Tools</div>
+                                    <span class="text-sm font-light text-gray-500">Connect with third-party tools that you're already using.</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex p-3 rounded-lg hover:bg-gray-50">
+                                <div>
+                                    <div class="font-semibold">Marketing Automation</div>
+                                    <span class="text-sm font-light text-gray-500">Connect with third-party tools that you're already using.</span>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="col-span-2 p-4 lg:col-span-2">
+                        <h2 class="mb-2 font-semibold text-gray-900">Our brands</h2>
+                        <p class="mb-2 font-light text-gray-500">At JBS Foods, we pride ourselves on a portfolio of brands that cater to a variety of preferences.</p>
+                        <a href="#" class="inline-flex items-center text-sm font-medium text-primary-600 hover:text-primary-600">
+                            Explore our brands
+                            <svg class="ml-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z" /></svg>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </nav>
+</header>

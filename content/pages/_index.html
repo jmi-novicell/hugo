@@ -1,0 +1,186 @@
+---
+title: Tailwind CSS Landing Pages - Flowbite
+description: Get started with a collection of over 53 page templates based on Tailwind CSS for Marketing UI purposes including landing pages, contact pages, about pages, and more
+layout: main
+navbar: default
+drawer: pages
+url: /pages/
+---
+
+<section class="bg-white dark:bg-gray-900">
+  <div class="grid max-w-screen-xl px-4 py-8 mx-auto lg:gap-8 xl:gap-0 lg:py-16 lg:grid-cols-12 pt-20 lg:pt-32 relative">
+      <div class="mr-auto place-self-center lg:col-span-7">
+          <h1 class="max-w-2xl mb-4 text-4xl font-extrabold tracking-tight leading-none md:text-5xl xl:text-6xl dark:text-white">Premium pages built with Tailwind CSS</h1>
+          <p class="max-w-2xl mb-6 text-gray-500 lg:mb-8 md:text-lg lg:text-xl dark:text-gray-400">Get started with 53 premium UI pages built with the utility classes from Tailwind CSS to upgrade your web development stack and customize the colors, fonts.</p>
+          <a href="#pages" class="inline-flex items-center justify-center px-5 py-3 mr-3 text-base font-medium text-center text-black border border-2 rounded-lg bg-primary-700 hover:bg-primary-800 focus:ring-4 focus:ring-primary-300">
+              Explore pages
+              <svg class="w-5 h-5 ml-2 -mr-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
+          </a>
+      </div>
+      <div class="hidden lg:mt-0 lg:col-span-5 lg:flex">
+          <img src="/images/templates.png" class="dark:hidden xl:absolute xl:bottom-0 xl:right-0 max-w-xl w-full" alt="Tailwind CSS Marketing UI Templates">
+          <img src="/images/templates-dark.png" class="hidden dark:block max-w-xl xl:absolute xl:bottom-0 xl:right-0 w-full" alt="Tailwind CSS Marketing UI Templates Dark Mode">
+      </div>                
+  </div>
+</section>
+
+<section id="pages" class="py-8 bg-gray-50 dark:bg-gray-800 lg:py-24">
+  <div class="px-4 mx-auto max-w-screen-xl lg:px-4 lg:text-center">
+    <h2 class="mb-4 text-2xl font-bold tracking-tight text-gray-900 lg:font-extrabold lg:text-4xl lg:leading-snug dark:text-white lg:text-center 2xl:px-48">Explore all pages</h2>
+    <p class="mb-10 text-lg font-normal text-gray-500 dark:text-gray-400 lg:text-center lg:text-xl lg:px-64 lg:mb-16">Explore the whole collection of official 53 premium landing and marketing UI pages coded with Tailwind CSS and Flowbite</p>
+    <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
+      {{< components.inline >}}
+        {{- range (index $.Site.Data "components").pages }}
+          <a href="{{ .slug }}" class="h-64 bg-white rounded-lg border border-gray-100 hover:border-gray-100 dark:border-gray-800 dark:hover:border-gray-700 hover:shadow-lg dark:hover:shadow-lg-light dark:bg-gray-900">
+            <div class="bg-gray-100 dark:bg-gray-700 rounded-t-md py-2.5 px-5 flex justify-between items-center border-b border-gray-200 dark:border-gray-700">
+              <span class="text-base font-medium text-gray-900 dark:text-white">{{ .name }}</span>
+              <span class="text-gray-500 dark:text-gray-400">
+                  <svg class="w-3.5 h-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 18 18">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11v4.833A1.166 1.166 0 0 1 13.833 17H2.167A1.167 1.167 0 0 1 1 15.833V4.167A1.166 1.166 0 0 1 2.167 3h4.618m4.447-2H17v5.768M9.111 8.889l7.778-7.778"></path>
+                  </svg>
+              </span>
+            </div>
+            <div class="flex justify-center items-center h-52">
+              <div class="relative dark:hidden {{ .classes }}">
+                    <img alt="{{ .name }} thumbnail" src="{{ .svgSrc }}">
+              </div>
+              <div class="hidden relative dark:block {{ .classes }}">
+                <img alt="{{ .name }} dark thumbnail" src="{{ .svgDarkSrc }}">
+              </div>
+            </div>
+        </a>
+        {{ end -}}
+      {{< /components.inline >}}
+    </div>
+  </div>
+</section>
+
+<section class="bg-white dark:bg-gray-900 border-y border-gray-100 dark:border-gray-700">
+    <div class="mx-auto max-w-screen-xl px-4 py-8 lg:py-24">
+       <div class="mx-auto grid max-w-screen-xl grid-cols-1 items-start justify-between gap-24 py-1 lg:grid-cols-2">
+          <div class="flex flex-col gap-8">
+             <div class="flex w-full flex-col items-start justify-center gap-6">
+                <h2 class="text-3xl font-extrabold leading-none text-gray-900 dark:text-white lg:text-4xl">Design with Figma</h2>
+                <p class="text-lg text-gray-500 dark:text-gray-400">Get started with the definitive design system for building web applications with Tailwind CSS and Flowbite with Figma by leveraging hundreds of UI components, sections, and pages based on variants, properties, auto-layout, dark mode, responsive support, and more.</p>
+             </div>
+             <div class="flex flex-col items-center gap-4">
+                <div class="max-w-l isolate flex flex-col items-start gap-4 self-stretch">
+                   <a rel="nofollow noreferrer noopener" target="_blank" class="inline-flex lg:max-w-sm items-center justify-start gap-5 self-stretch rounded-lg border border-gray-200 bg-white px-4 py-3.5 text-center text-base font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-gray-700 sm:gap-7" href="https://www.figma.com/file/SrvjS6Pmn04fT6ZEUa1spW/flowbite-pro-figma-v2.9.0?type=design&mode=design">
+                      <img src="/images/technologies/figma.svg" class="w-8 h-8 rounded-lg" alt="Figma logo">Preview in Figma
+                      <div class="ml-auto block">
+                         <svg class="w-4 h-4 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 10">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 5h12m0 0L9 1m4 4L9 9"></path>
+                         </svg>
+                      </div>
+                   </a>
+                   <a class="inline-flex lg:max-w-sm items-center justify-start gap-4 self-stretch rounded-lg border border-gray-200 bg-white px-4 py-3.5 text-center text-base font-medium text-gray-900 placeholder:py-3.5 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-gray-700 sm:gap-6" href="https://flowbite.com/figma/">
+                      <img src="/images/logo.svg" class="w-8 h-8 rounded-lg" alt="Flowbite logo">Learn more
+                      <div class="ml-auto block">
+                         <svg class="w-4 h-4 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 10">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 5h12m0 0L9 1m4 4L9 9"></path>
+                         </svg>
+                      </div>
+                   </a>
+                </div>
+             </div>
+          </div>
+          <div class="hidden h-full flex-col items-center justify-center lg:flex">
+             <div class="relative rounded-xl dark:hidden"><img src="/images/figma-mockup-light.svg" class="max-w-auto w-full" alt="Flowbite Figma Design System mockup"></div>
+             <div class="relative hidden dark:block"><img src="/images/figma-mockup-dark.svg" class="max-w-auto w-full rounded-xl" alt="Flowbite Figma Design System mockup (dark mode)"></div>
+          </div>
+       </div>
+    </div>
+</section>
+
+<section class="bg-gray-50 dark:bg-gray-800">
+  <div class="mx-auto w-full max-w-screen-xl px-4 py-8 lg:py-24">
+    <div class="flex w-full flex-row self-stretch py-6 lg:gap-16 lg:py-10">
+        <div class="hidden w-1/2 items-center lg:flex"><img src="/images/dark-mode.svg" class="dark:hidden w-full" alt="Flowbite Dark Mode"><img src="/images/dark-mode-dark.svg" class="hidden dark:block w-full" alt="Flowbite Dark Mode (dark)"></div>
+        <div class="flex w-1/2 flex-grow flex-col items-start gap-4 divide-y dark:divide-gray-700 lg:gap-8">
+          <div class="flex flex-col items-start gap-3 self-stretch sm:gap-4">
+              <h2 class="text-3xl font-extrabold leading-tight text-gray-900 dark:text-white lg:text-4xl">Dark mode integration</h2>
+              <p class="text-lg text-gray-500 dark:text-gray-400">Flowbite has native built-in support for <a href="https://flowbite.com/docs/customize/dark-mode/" class="text-lg font-medium text-gray-900 underline hover:no-underline dark:text-white">dark mode</a> by using the variants from Tailwind CSS and the Flowbite Design System.</p>
+              <p class="text-lg text-gray-500 dark:text-gray-400">All of the UI components and templates from Flowbite will automatically switch to dark mode based on your browser settings or custom project configuration.</p>
+          </div>
+          <div class="flex flex-col items-start self-stretch pt-8">
+              <ul class="mb-6 list-inside list-none space-y-4 font-medium text-gray-900 dark:text-white lg:mb-8">
+                <li class="flex items-center gap-2">
+                    <svg class="h-5 w-5 rounded-full bg-blue-100 p-1 text-blue-700 dark:text-blue-600 dark:bg-gray-700" width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M4.99992 8.29289L4.64637 7.93934L1.35697 4.64995C1.26295 4.56044 1.13776 4.51096 1.00786 4.51209C0.876764 4.51323 0.751358 4.56582 0.658654 4.65852C0.56595 4.75122 0.513365 4.87663 0.512226 5.00773C0.511097 5.13763 0.560568 5.26282 0.650079 5.35684L4.64642 9.35318C4.64644 9.3532 4.64645 9.35322 4.64647 9.35323C4.74023 9.44693 4.86736 9.49957 4.99992 9.49957C5.13248 9.49957 5.25961 9.44693 5.35337 9.35323L4.99992 8.29289ZM4.99992 8.29289L5.35347 7.93934L12.6464 0.646393C12.6464 0.646376 12.6465 0.646358 12.6465 0.64634C12.7402 0.552638 12.8674 0.5 12.9999 0.5C13.1325 0.5 13.2597 0.552658 13.3534 0.646393C13.4471 0.740146 13.4997 0.867253 13.4997 0.999786C13.4997 1.13234 13.4471 1.25947 13.3534 1.35323C13.3533 1.35325 13.3533 1.35327 13.3533 1.35329L5.35342 9.35318L4.99992 8.29289Z" stroke="currentColor"></path>
+                    </svg>
+                    Increased accessibility based on room brightness
+                </li>
+                <li class="flex items-center gap-2">
+                    <svg class="h-5 w-5 rounded-full bg-blue-100 p-1 text-blue-700 dark:text-blue-600 dark:bg-gray-700" width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M4.99992 8.29289L4.64637 7.93934L1.35697 4.64995C1.26295 4.56044 1.13776 4.51096 1.00786 4.51209C0.876764 4.51323 0.751358 4.56582 0.658654 4.65852C0.56595 4.75122 0.513365 4.87663 0.512226 5.00773C0.511097 5.13763 0.560568 5.26282 0.650079 5.35684L4.64642 9.35318C4.64644 9.3532 4.64645 9.35322 4.64647 9.35323C4.74023 9.44693 4.86736 9.49957 4.99992 9.49957C5.13248 9.49957 5.25961 9.44693 5.35337 9.35323L4.99992 8.29289ZM4.99992 8.29289L5.35347 7.93934L12.6464 0.646393C12.6464 0.646376 12.6465 0.646358 12.6465 0.64634C12.7402 0.552638 12.8674 0.5 12.9999 0.5C13.1325 0.5 13.2597 0.552658 13.3534 0.646393C13.4471 0.740146 13.4997 0.867253 13.4997 0.999786C13.4997 1.13234 13.4471 1.25947 13.3534 1.35323C13.3533 1.35325 13.3533 1.35327 13.3533 1.35329L5.35342 9.35318L4.99992 8.29289Z" stroke="currentColor"></path>
+                    </svg>
+                    Better visibility for users with low vision
+                </li>
+                <li class="flex items-center gap-2">
+                    <svg class="h-5 w-5 rounded-full bg-blue-100 p-1 text-blue-700 dark:text-blue-600 dark:bg-gray-700" width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M4.99992 8.29289L4.64637 7.93934L1.35697 4.64995C1.26295 4.56044 1.13776 4.51096 1.00786 4.51209C0.876764 4.51323 0.751358 4.56582 0.658654 4.65852C0.56595 4.75122 0.513365 4.87663 0.512226 5.00773C0.511097 5.13763 0.560568 5.26282 0.650079 5.35684L4.64642 9.35318C4.64644 9.3532 4.64645 9.35322 4.64647 9.35323C4.74023 9.44693 4.86736 9.49957 4.99992 9.49957C5.13248 9.49957 5.25961 9.44693 5.35337 9.35323L4.99992 8.29289ZM4.99992 8.29289L5.35347 7.93934L12.6464 0.646393C12.6464 0.646376 12.6465 0.646358 12.6465 0.64634C12.7402 0.552638 12.8674 0.5 12.9999 0.5C13.1325 0.5 13.2597 0.552658 13.3534 0.646393C13.4471 0.740146 13.4997 0.867253 13.4997 0.999786C13.4997 1.13234 13.4471 1.25947 13.3534 1.35323C13.3533 1.35325 13.3533 1.35327 13.3533 1.35329L5.35342 9.35318L4.99992 8.29289Z" stroke="currentColor"></path>
+                    </svg>
+                    Improved readability for users with light sensitivity
+                </li>
+                <li class="flex items-center gap-2">
+                    <svg class="h-5 w-5 rounded-full bg-blue-100 p-1 text-blue-700 dark:text-blue-600 dark:bg-gray-700" width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M4.99992 8.29289L4.64637 7.93934L1.35697 4.64995C1.26295 4.56044 1.13776 4.51096 1.00786 4.51209C0.876764 4.51323 0.751358 4.56582 0.658654 4.65852C0.56595 4.75122 0.513365 4.87663 0.512226 5.00773C0.511097 5.13763 0.560568 5.26282 0.650079 5.35684L4.64642 9.35318C4.64644 9.3532 4.64645 9.35322 4.64647 9.35323C4.74023 9.44693 4.86736 9.49957 4.99992 9.49957C5.13248 9.49957 5.25961 9.44693 5.35337 9.35323L4.99992 8.29289ZM4.99992 8.29289L5.35347 7.93934L12.6464 0.646393C12.6464 0.646376 12.6465 0.646358 12.6465 0.64634C12.7402 0.552638 12.8674 0.5 12.9999 0.5C13.1325 0.5 13.2597 0.552658 13.3534 0.646393C13.4471 0.740146 13.4997 0.867253 13.4997 0.999786C13.4997 1.13234 13.4471 1.25947 13.3534 1.35323C13.3533 1.35325 13.3533 1.35327 13.3533 1.35329L5.35342 9.35318L4.99992 8.29289Z" stroke="currentColor"></path>
+                    </svg>
+                    High quality UI/UX design for modern applications
+                </li>
+              </ul>
+              <a class="flex w-full sm:w-auto sm:inline-flex items-center mb-3 sm:mb-0 text-white bg-blue-700 dark:bg-blue-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800 font-medium rounded-lg text-base px-5 py-2.5 text-center inline-block mr-4" href="https://flowbite.com/docs/customize/dark-mode/">
+                Learn how to integrate dark mode
+                <svg class="w-3.5 h-3.5 ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 10">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 5h12m0 0L9 1m4 4L9 9"></path>
+                </svg>
+              </a>
+          </div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-white dark:bg-gray-900">
+  <div class="mx-auto w-full max-w-screen-xl px-4 py-8 lg:py-24">
+      <div class="flex w-full flex-row self-stretch py-6 lg:gap-16 lg:py-10">
+        <div class="flex w-1/2 flex-grow flex-col items-start gap-4 divide-y dark:divide-gray-700 lg:gap-8">
+            <div class="flex flex-col items-start gap-3 self-stretch sm:gap-4">
+              <h2 class="text-3xl font-extrabold leading-tight text-gray-900 dark:text-white lg:text-4xl">Compatible with Tailwind CSS</h2>
+              <p class="text-lg text-gray-500 dark:text-gray-400">
+                  Flowbite uses the utility classes from Tailwind CSS under the hood and provides hundreds of UI components and templates that you can use to quickly develop websites directly from your HTML.
+              </p>
+              <p class="text-lg text-gray-500 dark:text-gray-400">The Flowbite Library also powers the interactivity of your UI components such as the modals, drawers, dropdowns, and navbars so that you barely have to write any JavaScript.</p>
+              <p class="text-lg text-gray-500 dark:text-gray-400">
+                  <a href="https://tailwindcss.com" class="text-lg font-medium text-gray-900 underline hover:no-underline dark:text-white">Tailwind CSS</a> <!-- -->is the most popular and open-source utility-first CSS framework on the market and the<!-- --> <a href="https://flowbite.com" class="text-lg font-medium text-gray-900 underline hover:no-underline dark:text-white">Flowbite ecosystem</a> <!-- -->uses this framework in all of the libraries including the vanilla JS, Svelte, Vue, and React one.
+              </p>
+              <div class="flex flex-row gap-4">
+                  <a class="flex items-center gap-2 font-medium text-primary-600 dark:text-primary-500 hover:underline" href="https://flowbite.com">
+                    Learn more about Flowbite
+                    <svg width="16" height="11" viewBox="0 0 16 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M10.293 0.792787C10.4805 0.605316 10.7348 0.5 11 0.5C11.2652 0.5 11.5195 0.605316 11.707 0.792787L15.707 4.79279C15.8945 4.98031 15.9998 5.23462 15.9998 5.49979C15.9998 5.76495 15.8945 6.01926 15.707 6.20679L11.707 10.2068C11.5184 10.3889 11.2658 10.4897 11.0036 10.4875C10.7414 10.4852 10.4906 10.38 10.3052 10.1946C10.1198 10.0092 10.0146 9.75838 10.0123 9.49619C10.01 9.23399 10.1108 8.98139 10.293 8.79279L12.586 6.49979H1C0.734784 6.49979 0.48043 6.39443 0.292893 6.20689C0.105357 6.01936 0 5.765 0 5.49979C0 5.23457 0.105357 4.98022 0.292893 4.79268C0.48043 4.60514 0.734784 4.49979 1 4.49979H12.586L10.293 2.20679C10.1055 2.01926 10.0002 1.76495 10.0002 1.49979C10.0002 1.23462 10.1055 0.980314 10.293 0.792787Z" fill="currentColor"></path>
+                    </svg>
+                  </a>
+              </div>
+            </div>
+        </div>
+        <div class="hidden w-1/2 items-center lg:flex">
+          <img alt="Tailwind CSS library" class="dark:hidden" src="/images/tailwind-library.svg">
+          <img alt="Tailwind CSS library dark" class="hidden dark:block" src="/images/tailwind-library-dark.svg">
+        </div>
+      </div>
+  </div>
+</section>
+
+<section class="bg-gray-50 dark:bg-gray-800">
+  <div class="py-8 px-4 mx-auto max-w-screen-xl sm:py-16 lg:px-6">
+      <div class="mx-auto max-w-screen-md text-center">
+          <h2 class="mb-4 text-3xl lg:text-4xl tracking-tight font-extrabold leading-tight text-gray-900 dark:text-white">Just a glimpse of Flowbite Pro</h2>
+          <p class="mb-6 lg:text-lg text-gray-500 dark:text-gray-400">This collection of templates is just a small part of what you get from the Flowbite Pro license from where you can get access to over 600 premium UI components, blocks, and templates available in Tailwind CSS and Flowbite.</p>
+          <a href="https://flowbite.com/pro/" target="_blank" class="inline-flex items-center text-black border-2 border-black bg-primary-700 hover:bg-primary-800 focus:ring-4 focus:ring-primary-300 font-medium rounded-lg text-base px-5 py-2.5 mr-2 focus:outline-none">Learn more about the pro version</a>
+          <a href="https://flowbite.com/pro/#pricing" target="_blank" class="inline-flex items-center py-2.5 px-5 me-2 mb-2 text-base font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700">Pricing & FAQ</a>
+      </div>
+  </div>
+</section>
+
+{{< footer >}}  

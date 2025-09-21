@@ -1,0 +1,60 @@
+<header class="shadow-md">
+    <div class="top-header"></div>
+    <nav class="bg-gray-100 border-gray-200">
+        <div class="flex flex-wrap justify-between items-center mx-auto max-w-screen-xl px-4 md:px-6 py-2.5">
+            {{ partial "megamenu/first-level/logo-search-input.html" . }}
+            <div class="flex items-center">
+                {{ partial "megamenu/first-level/no-login-links-items.html" . }}
+
+                <!-- Botones drawer / mobile -->
+                {{ $drawer := .Page.Params.drawer | default "none" }}
+
+                {{ if eq $drawer "pages" }}
+                    <button
+                        data-drawer-target="drawer-navigation"
+                        data-drawer-show="drawer-navigation"
+                        aria-controls="drawer-navigation"
+                        class="inline-flex items-center text-black border-black border-2 bg-primary-700 hover:bg-primary-800 focus:ring-4 focus:ring-primary-300
+                            font-medium rounded-lg text-sm px-4 lg:px-5 py-2 lg:py-2.5 mr-2 lg:mr-0 focus:outline-none cursor-pointer">
+                        <svg class="w-3.5 h-3.5 mr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 20">
+                        <path d="M16 14V2a2 2 0 0 0-2-2H2a2 2 0 0 0-2 2v15a3 3 0 0 0 3 3h12a1 1 0 0 0 0-2h-1v-2a2 2 0 0 0 2-2ZM4 2h2v12H4V2Zm8 16H3a1 1 0 0 1 0-2h9v2Z" />
+                        </svg>
+                        View pages
+                    </button>
+                {{ else if eq $drawer "components" }}
+                    <button
+                        data-drawer-target="drawer-ui-components"
+                        data-drawer-show="drawer-ui-components"
+                        aria-controls="drawer-ui-components"
+                        class="inline-flex items-center text-black border-black border-2 bg-primary-700 hover:bg-primary-800 focus:ring-4 focus:ring-primary-300
+                            font-medium rounded-lg text-sm px-4 lg:px-5 py-2 lg:py-2.5 mr-2 lg:mr-0 focus:outline-none cursor-pointer">
+                        <svg class="w-3.5 h-3.5 mr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 20">
+                        <path d="M16 14V2a2 2 0 0 0-2-2H2a2 2 0 0 0-2 2v15a3 3 0 0 0 3 3h12a1 1 0 0 0 0-2h-1v-2a2 2 0 0 0 2-2ZM4 2h2v12H4V2Zm8 16H3a1 1 0 0 1 0-2h9v2Z" />
+                        </svg>
+                        View components
+                    </button>
+                {{ else if eq $drawer "both" }}
+                    <div class="flex gap-2">
+                        <button
+                        data-drawer-target="drawer-navigation"
+                        data-drawer-show="drawer-navigation"
+                        aria-controls="drawer-navigation"
+                        class="inline-flex items-center text-black border-black border-2 bg-primary-700 hover:bg-primary-800 focus:ring-4 focus:ring-primary-300
+                                font-medium rounded-lg text-sm px-4 py-2 focus:outline-none cursor-pointer">
+                        View pages
+                        </button>
+                        <button
+                        data-drawer-target="drawer-ui-components"
+                        data-drawer-show="drawer-ui-components"
+                        aria-controls="drawer-ui-components"
+                        class="inline-flex items-center text-black border-black border-2 bg-primary-700 hover:bg-primary-800 focus:ring-4 focus:ring-primary-300
+                                font-medium rounded-lg text-sm px-4 py-2 focus:outline-none cursor-pointer">
+                        View components
+                        </button>
+                    </div>
+                {{ end }}
+            </div>
+        </div>
+    </nav>
+    {{ partial "megamenu/second-level/second-level.html" . }}
+</header>

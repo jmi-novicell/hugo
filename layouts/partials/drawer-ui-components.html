@@ -1,0 +1,48 @@
+<div id="drawer-ui-components"
+     class="fixed top-0 left-0 z-50 h-screen p-4 overflow-y-auto transition-transform -translate-x-full bg-white w-64"
+     tabindex="-1"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="drawer-ui-components-label">
+  <h5 id="drawer-ui-components-label" class="text-base font-semibold text-gray-500 uppercase">
+    All components
+  </h5>
+
+  <button type="button"
+          data-drawer-hide="drawer-ui-components"
+          aria-controls="drawer-ui-components"
+          class="text-gray-400 bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm w-8 h-8 absolute top-2.5 end-2.5 inline-flex items-center justify-center">
+    <svg class="w-3 h-3" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 14">
+      <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="m1 1 6 6m0 0 6 6M7 7l6-6M7 7l-6 6"/>
+    </svg>
+    <span class="sr-only">Close menu</span>
+  </button>
+
+  <div class="py-4 px-2 overflow-y-auto">
+    <ul class="space-y-1 font-medium">
+      {{ $current := .RelPermalink | relURL }}
+      {{ range $index, $component := sort .Site.Data.components.ui "name" "asc" }}
+        {{ $isActive := eq (relURL $component.slug) $current }}
+        <li>
+          <a href="{{ $component.slug | relURL }}"
+            data-drawer-hide="drawer-ui-components"
+            class="flex items-center w-full p-2 rounded-lg transition duration-75 group
+                    {{ if $isActive }} bg-primary-50 text-primary-700 {{ else }} text-gray-900 hover:bg-gray-100 {{ end }}"
+            {{ if $isActive }} aria-current="page" {{ end }}>
+            
+            <span class="inline-flex w-5 h-5 shrink-0">
+              <img src="{{ $component.svgSrc | relURL }}" alt="" class="block dark:hidden w-5 h-5">
+              <img src="{{ $component.svgDarkSrc | relURL }}" alt="" class="hidden dark:block w-5 h-5">
+            </span>
+
+            <!-- Aquí mostramos el número + nombre -->
+            <span class="flex-1 text-left whitespace-nowrap ml-3">
+              {{ add $index 1 }}. {{ $component.name }}
+            </span>
+          </a>
+        </li>
+      {{ end }}
+    </ul>
+  </div>
+</div>

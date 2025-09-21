@@ -1,0 +1,45 @@
+{{/* Parámetros opcionales: src=(components|pages), sortby, order=(asc|desc), limit */}}
+{{- $src    := .Get "src"    | default "components" -}}
+{{- $sortby := .Get "sortby" | default "name" -}}
+{{- $order  := .Get "order"  | default "asc" -}}
+{{- $limit  := .Get "limit"  | default 0 -}}
+
+{{- $data  := index site.Data "components" -}}        {{/* data/components.json */}}
+{{- $items := index $data $src -}}                    {{/* "components" o "pages" */}}
+
+{{- if eq $order "desc" -}}
+  {{- $items = sort $items $sortby "desc" -}}
+{{- else -}}
+  {{- $items = sort $items $sortby -}}
+{{- end -}}
+
+{{- if gt $limit 0 -}}
+  {{- $items = first $limit $items -}}
+{{- end -}}
+
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
+  {{- range $items }}
+    <a href="{{ .slug }}" class="block bg-white dark:bg-gray-900 rounded-lg border border-gray-100 dark:border-gray-700 hover:shadow-lg transition-shadow">
+      <div class="px-5 py-3 border-b border-gray-100 dark:border-gray-700 flex items-center justify-between">
+        <span class="font-medium text-gray-900 dark:text-white">{{ .name }}</span>
+        <svg class="w-4 h-4 text-gray-500 dark:text-gray-400" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M15 11v4.833A1.166 1.166 0 0 1 13.833 17H2.167A1.167 1.167 0 0 1 1 15.833V4.167A1.166 1.166 0 0 1 2.167 3h4.618m4.447-2H17v5.768M9.111 8.889l7.778-7.778"/>
+        </svg>
+      </div>
+      <div class="p-5">
+        <p class="text-gray-600 dark:text-gray-400">
+          {{ with .desc }}{{ . }}{{ else }}UI reutilizable listo para producción.{{ end }}
+        </p>
+        <div class="mt-4 h-36 bg-gray-50 dark:bg-gray-800 rounded-md grid place-items-center">
+          <div class="relative dark:hidden {{ .classes }}">
+            <img alt="{{ .name }} thumbnail" src="{{ .svgSrc }}">
+          </div>
+          <div class="hidden relative dark:grid {{ .classes }}">
+            <img alt="{{ .name }} dark thumbnail" src="{{ .svgDarkSrc }}">
+          </div>
+        </div>
+      </div>
+    </a>
+  {{- end }}
+</div>

@@ -1,0 +1,7 @@
+{{/* Uso: {{< frompage "/components/hero" >}}  */}}
+{{- $p := site.GetPage (.Get 0) -}}
+{{- with $p -}}
+  {{ .Content }}
+{{- else -}}
+  {{ errorf "frompage: no encuentro la página %q" (.Get 0) }}
+{{- end -}}

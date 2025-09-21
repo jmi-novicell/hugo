@@ -1,0 +1,10 @@
+<svg width="448" height="252" viewBox="0 0 448 252" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="446" height="250" rx="12" stroke="#111827" stroke-width="2"></rect>
+  <rect x="56" y="60" width="336" height="32" rx="6" stroke="#111827" stroke-width="2"></rect>
+  <rect x="56" y="104" width="208" height="32" rx="6" stroke="#111827" stroke-width="2"></rect>
+  <rect x="272" y="104" width="120" height="32" rx="16" stroke="#111827" stroke-width="2"></rect>
+  <rect x="56" y="148" width="336" height="32" rx="6" stroke="#111827" stroke-width="2"></rect>
+  <rect x="56" y="192" width="18" height="18" rx="3" stroke="#111827" stroke-width="2"></rect>
+  <path d="M60 201l4 4 8-8" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+  <text x="82" y="206" fill="#111827" font-size="14" font-family="system-ui, -apple-system, Segoe UI, Roboto">I agree to terms</text>
+</svg>

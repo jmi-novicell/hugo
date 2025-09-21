@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Componente de catálogo de productos reutilizable.">
+<meta name="author" content="Flowbite">
+<meta name="generator" content="Hugo 0.145.0">
+
+<title>Product Catalog</title>
+
+<link rel="canonical" href="https://front.fatroibericas.sg-host.com/components/products-catalog/">
+
+
+
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://front.fatroibericas.sg-host.com/fonts/roboto/Roboto-Regular.5bc5dde1114d0d76cbe87399b3f224648a0e11a162e57cf997e44be265fa6e05.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://front.fatroibericas.sg-host.com/fonts/roboto/Roboto-Medium.4138cc19f16835bf4ea54961a3570015b7fa972b45273fa8a66e61b0bbca6c3b.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://front.fatroibericas.sg-host.com/fonts/roboto/Roboto-Bold.d999e5234fd7e06ebfe9fa312d909f3c2df556bbaea25b0b27ddb7fc91ac9713.woff2">
+
+<link rel="stylesheet" href="https://front.fatroibericas.sg-host.com/css/tokens.min.a39d66b5c58f5fe463cbf5aa6ec901f288b238fbb8b13be9ad5b871b0f846bc4.css">
+
+<link rel="stylesheet" href="https://front.fatroibericas.sg-host.com/css/fonts.min.8d0866fa9fc94553b3d14c29c36049fed5e27c3c9bacc49b24a1635bbf3e7beb.css">
+
+
+<link rel="stylesheet" href="https://front.fatroibericas.sg-host.com/_bundles/css/app.css">
+
+<link rel="apple-touch-icon" sizes="180x180" href="https://front.fatroibericas.sg-host.com/images/logos/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://front.fatroibericas.sg-host.com/images/logos/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://front.fatroibericas.sg-host.com/images/logos/favicon/favicon-16x16.png">
+<link rel="icon" type="image/png" href="https://front.fatroibericas.sg-host.com/images/logos/favicon/favicon.ico">
+<link rel="manifest" href="https://front.fatroibericas.sg-host.com/images/logos/favicon/site.webmanifest">
+<link rel="mask-icon" href="https://front.fatroibericas.sg-host.com/images/logos/favicon/safari-pinned-tab.svg" color="#5bbad5">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="theme-color" content="#ffffff">
+<!-- Twitter -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@">
+<meta name="twitter:creator" content="@">
+<meta name="twitter:title" content="Product Catalog">
+<meta name="twitter:description" content="Componente de catálogo de productos reutilizable.">
+<meta name="twitter:image" content="https://front.fatroibericas.sg-host.com/marketing-ui/demo/images/og-image.jpg">
+
+<!-- Facebook -->
+<meta property="og:url" content="https://front.fatroibericas.sg-host.com/components/products-catalog/">
+<meta property="og:title" content="Product Catalog">
+<meta property="og:description" content="Componente de catálogo de productos reutilizable.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://front.fatroibericas.sg-host.com/marketing-ui/demo/images/og-image.jpg">
+<meta property="og:image:type" content="image/png">
+
+
+
+
+</head>
+
+
+<body class="bg-gray-50 dark:bg-gray-800">
+  
+
+
+  
+
+  
+
+
+
+
+
+  
+  <main class="w-full antialiased">
+     
+
+<section class="bg-[var(--colors-background-bg-secondary)]">
+
+    <div class="py-8 px-4 mx-auto max-w-screen-xl lg:px-6">
+        <h2 class="text-3xl font-normal text-gray-900">
+            <span class="font-semibold text-gray-900">Todos los productos</span> de Fatro
+        </h2>
+    </div>
+
+    <div class="pb-8 px-4 mx-auto max-w-screen-xl lg:px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+
+            <div class="col-span-1">
+                <div class="w-full sm:w-auto py-0.5 relative">
+                    <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+                        <svg class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                          <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                        </svg>
+                    </div>
+                    <input id="inline-search-product" type="text" class="block w-full p-3 pl-10 text-sm text-gray-900 bg-white border border-gray-300 rounded-lg focus:ring-primary-500 focus:border-primary-500" placeholder="Buscar producto">
+                </div>
+                <div id="accordion-flush" data-accordion="collapse" data-active-classes="bg-white text-gray-900" data-inactive-classes="text-gray-500">
+                    <h2 id="accordion-flush-heading-1">
+                        <button type="button" class="flex items-center justify-between w-full py-5 font-medium rtl:text-right gap-3 border-b border-gray-200 !text-black !bg-[var(--colors-background-bg-secondary)] cursor-pointer" data-accordion-target="#accordion-flush-body-1" aria-expanded="true" aria-controls="accordion-flush-body-1">
+                            <span>What is Flowbite?</span>
+                            <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5"/>
+                            </svg>
+                        </button>
+                    </h2>
+                    <div id="accordion-flush-body-1" class="hidden" aria-labelledby="accordion-flush-heading-1">
+                        <div class="py-5 border-b border-gray-200">
+                            <div class="px-0 space-y-4">
+                                <div>
+                                    <div class="space-y-2">
+                                        <div class="flex items-center">
+                                            <input id="industry-conferences" type="checkbox" value=""
+                                                class="w-4 h-4 bg-gray-100 border-gray-300 rounded text-primary-600 focus:ring-primary-500 focus:ring-2" />
+                        
+                                            <label for="industry-conferences"
+                                                class="ml-2 text-sm font-medium text-gray-900">
+                                                Industry Conferences
+                                            </label>
+                                        </div>
+                        
+                                        <div class="flex items-center">
+                                            <input id="webinars" type="checkbox" value=""
+                                                class="w-4 h-4 bg-gray-100 border-gray-300 rounded text-primary-600 focus:ring-primary-500 focus:ring-2" />
+                        
+                                            <label for="webinars"
+                                                class="ml-2 text-sm font-medium text-gray-900">
+                                                Webinars
+                                            </label>
+                                        </div>
+                        
+                                        <div class="flex items-center">
+                                            <input id="sales-kick-offs" type="checkbox" value="" checked
+                                                class="w-4 h-4 bg-gray-100 border-gray-300 rounded text-primary-600 focus:ring-primary-500 focus:ring-2" />
+                        
+                                            <label for="sales-kick-offs"
+                                                class="ml-2 text-sm font-medium text-gray-900">
+                                                Sales Kick-Offs
+                                            </label>
+                                        </div>
+                        
+                                        <div class="flex items-center">
+                                            <input id="user-conferences" type="checkbox" value=""
+                                                class="w-4 h-4 bg-gray-100 border-gray-300 rounded text-primary-600 focus:ring-primary-500 focus:ring-2" />
+                        
+                                            <label for="user-conferences"
+                                                class="ml-2 text-sm font-medium text-gray-900">
+                                                User Conferences
+                                            </label>
+                                        </div>
+                        
+                                        <div class="flex items-center">
+                                            <input id="private-events" type="checkbox" value="" checked
+                                                class="w-4 h-4 bg-gray-100 border-gray-300 rounded text-primary-600 focus:ring-primary-500 focus:ring-2" />
+                        
+                                            <label for="private-events"
+                                                class="ml-2 text-sm font-medium text-gray-900">
+                                                Private Events
+                                            </label>
+                                        </div>
+                        
+                                        <div class="flex items-center">
+                                            <input id="field-marketing-events" type="checkbox" value=""
+                                                class="w-4 h-4 bg-gray-100 border-gray-300 rounded text-primary-600 focus:ring-primary-500 focus:ring-2" />
+                        
+                                            <label for="field-marketing-events"
+                                                class="ml-2 text-sm font-medium text-gray-900">
+                                                Field Marketing Events
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h2 id="accordion-flush-heading-2">
+                    <button type="button" class="flex items-center justify-between w-full py-5 font-medium rtl:text-right gap-3 border-b border-gray-200 !text-black !bg-[var(--colors-background-bg-secondary)] cursor-pointer" data-accordion-target="#accordion-flush-body-2" aria-expanded="false" aria-controls="accordion-flush-body-2">
+                        <span>Is there a Figma file available?</span>
+                        <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5"/>
+                        </svg>
+                    </button>
+                    </h2>
+                    <div id="accordion-flush-body-2" class="hidden" aria-labelledby="accordion-flush-heading-2">
+                        <div class="py-5 border-b border-gray-200">
+                            <div class="px-0 space-y-4">
+                                <div>
+                                    <div class="space-y-2">
+                                        <div class="flex items-center">
+                                            <input id="industry-conferences" type="checkbox" value=""
+                                                class="w-4 h-4 bg-gray-100 border-gray-300 rounded text-primary-600 focus:ring-primary-500 focus:ring-2" />
+                        
+                                            <label for="industry-conferences"
+                                                class="ml-2 text-sm font-medium text-gray-900">
+                                                Industry Conferences
+                                            </label>
+                                        </div>
+                        
+                                        <div class="flex items-center">
+                                            <input id="webinars" type="checkbox" value=""
+                                                class="w-4 h-4 bg-gray-100 border-gray-300 rounded text-primary-600 focus:ring-primary-500 focus:ring-2" />
+                        
+                                            <label for="webinars"
+                                                class="ml-2 text-sm font-medium text-gray-900">
+                                                Webinars
+                                            </label>
+                                        </div>
+                        
+                                        <div class="flex items-center">
+                                            <input id="sales-kick-offs" type="checkbox" value="" checked
+                                                class="w-4 h-4 bg-gray-100 border-gray-300 rounded text-primary-600 focus:ring-primary-500 focus:ring-2" />
+                        
+                                            <label for="sales-kick-offs"
+                                                class="ml-2 text-sm font-medium text-gray-900">
+                                                Sales Kick-Offs
+                                            </label>
+                                        </div>
+                        
+                                        <div class="flex items-center">
+                                            <input id="user-conferences" type="checkbox" value=""
+                                                class="w-4 h-4 bg-gray-100 border-gray-300 rounded text-primary-600 focus:ring-primary-500 focus:ring-2" />
+                        
+                                            <label for="user-conferences"
+                                                class="ml-2 text-sm font-medium text-gray-900">
+                                                User Conferences
+                                            </label>
+                                        </div>
+                        
+                                        <div class="flex items-center">
+                                            <input id="private-events" type="checkbox" value="" checked
+                                                class="w-4 h-4 bg-gray-100 border-gray-300 rounded text-primary-600 focus:ring-primary-500 focus:ring-2" />
+                        
+                                            <label for="private-events"
+                                                class="ml-2 text-sm font-medium text-gray-900">
+                                                Private Events
+                                            </label>
+                                        </div>
+                        
+                                        <div class="flex items-center">
+                                            <input id="field-marketing-events" type="checkbox" value=""
+                                                class="w-4 h-4 bg-gray-100 border-gray-300 rounded text-primary-600 focus:ring-primary-500 focus:ring-2" />
+                        
+                                            <label for="field-marketing-events"
+                                                class="ml-2 text-sm font-medium text-gray-900">
+                                                Field Marketing Events
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-span-3">
+                 
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  <!-- Tarjeta de producto -->
+                  <div class="bg-white border border-gray-200 rounded-lg shadow p-5 flex flex-col items-start mb-4">
+                    <img src="https://placehold.co/260x224" alt="Producto" class="mb-4 w-full h-56 object-contain" />
+                    <h5 class="text-lg font-bold text-gray-900">Dalmaprost</h5>
+                    <p class="text-sm text-gray-600 text-left mb-2">D-Cloprostenol, La prostaglandina 100% activa</p>
+                    <p class="text-xs text-gray-500 uppercase font-medium mt-2">Especies</p>
+                    <div class="flex space-x-2 mt-1 mb-4">
+                      <!-- Aquí puedes poner íconos de especies en SVG o imágenes -->
+                      <span>🐄</span><span>🐐</span><span>🐑</span><span>🐕</span><span>🐈</span><span>🐖</span>
+                    </div>
+                    <a href="#" class="mt-auto inline-flex items-center px-4 py-2 text-sm font-medium text-gray-900 bg-yellow-400 rounded-lg hover:bg-yellow-500 focus:ring-4 focus:outline-none focus:ring-yellow-300">
+                      📄 Ver ficha técnica
+                    </a>
+                  </div>
+                
+                  <!-- Tarjeta de producto -->
+                  <div class="bg-white border border-gray-200 rounded-lg shadow p-5 flex flex-col items-start mb-4">
+                      <img src="https://placehold.co/260x224" alt="Producto" class="mb-4 w-full h-56 object-contain" />
+                      <h5 class="text-lg font-bold text-gray-900">Dalmaprost</h5>
+                      <p class="text-sm text-gray-600 text-left mb-2">D-Cloprostenol, La prostaglandina 100% activa</p>
+                      <p class="text-xs text-gray-500 uppercase font-medium mt-2">Especies</p>
+                      <div class="flex space-x-2 mt-1 mb-4">
+                        <!-- Aquí puedes poner íconos de especies en SVG o imágenes -->
+                        <span>🐄</span><span>🐐</span><span>🐑</span><span>🐕</span><span>🐈</span><span>🐖</span>
+                      </div>
+                      <a href="#" class="mt-auto inline-flex items-center px-4 py-2 text-sm font-medium text-gray-900 bg-yellow-400 rounded-lg hover:bg-yellow-500 focus:ring-4 focus:outline-none focus:ring-yellow-300">
+                        📄 Ver ficha técnica
+                      </a>
+                  </div>
+                
+                  <!-- Tarjeta de producto -->
+                  <div class="bg-white border border-gray-200 rounded-lg shadow p-5 flex flex-col items-start mb-4">
+                      <img src="https://placehold.co/260x224" alt="Producto" class="mb-4 w-full h-56 object-contain" />
+                      <h5 class="text-lg font-bold text-gray-900">Dalmaprost</h5>
+                      <p class="text-sm text-gray-600 text-left mb-2">D-Cloprostenol, La prostaglandina 100% activa</p>
+                      <p class="text-xs text-gray-500 uppercase font-medium mt-2">Especies</p>
+                      <div class="flex space-x-2 mt-1 mb-4">
+                        <!-- Aquí puedes poner íconos de especies en SVG o imágenes -->
+                        <span>🐄</span><span>🐐</span><span>🐑</span><span>🐕</span><span>🐈</span><span>🐖</span>
+                      </div>
+                      <a href="#" class="mt-auto inline-flex items-center px-4 py-2 text-sm font-medium text-gray-900 bg-yellow-400 rounded-lg hover:bg-yellow-500 focus:ring-4 focus:outline-none focus:ring-yellow-300">
+                        📄 Ver ficha técnica
+                      </a>
+                  </div>
+                </div>
+                
+                  
+                 
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  <!-- Tarjeta de producto -->
+                  <div class="bg-white border border-gray-200 rounded-lg shadow p-5 flex flex-col items-start mb-4">
+                    <img src="https://placehold.co/260x224" alt="Producto" class="mb-4 w-full h-56 object-contain" />
+                    <h5 class="text-lg font-bold text-gray-900">Dalmaprost</h5>
+                    <p class="text-sm text-gray-600 text-left mb-2">D-Cloprostenol, La prostaglandina 100% activa</p>
+                    <p class="text-xs text-gray-500 uppercase font-medium mt-2">Especies</p>
+                    <div class="flex space-x-2 mt-1 mb-4">
+                      <!-- Aquí puedes poner íconos de especies en SVG o imágenes -->
+                      <span>🐄</span><span>🐐</span><span>🐑</span><span>🐕</span><span>🐈</span><span>🐖</span>
+                    </div>
+                    <a href="#" class="mt-auto inline-flex items-center px-4 py-2 text-sm font-medium text-gray-900 bg-yellow-400 rounded-lg hover:bg-yellow-500 focus:ring-4 focus:outline-none focus:ring-yellow-300">
+                      📄 Ver ficha técnica
+                    </a>
+                  </div>
+                
+                  <!-- Tarjeta de producto -->
+                  <div class="bg-white border border-gray-200 rounded-lg shadow p-5 flex flex-col items-start mb-4">
+                      <img src="https://placehold.co/260x224" alt="Producto" class="mb-4 w-full h-56 object-contain" />
+                      <h5 class="text-lg font-bold text-gray-900">Dalmaprost</h5>
+                      <p class="text-sm text-gray-600 text-left mb-2">D-Cloprostenol, La prostaglandina 100% activa</p>
+                      <p class="text-xs text-gray-500 uppercase font-medium mt-2">Especies</p>
+                      <div class="flex space-x-2 mt-1 mb-4">
+                        <!-- Aquí puedes poner íconos de especies en SVG o imágenes -->
+                        <span>🐄</span><span>🐐</span><span>🐑</span><span>🐕</span><span>🐈</span><span>🐖</span>
+                      </div>
+                      <a href="#" class="mt-auto inline-flex items-center px-4 py-2 text-sm font-medium text-gray-900 bg-yellow-400 rounded-lg hover:bg-yellow-500 focus:ring-4 focus:outline-none focus:ring-yellow-300">
+                        📄 Ver ficha técnica
+                      </a>
+                  </div>
+                
+                  <!-- Tarjeta de producto -->
+                  <div class="bg-white border border-gray-200 rounded-lg shadow p-5 flex flex-col items-start mb-4">
+                      <img src="https://placehold.co/260x224" alt="Producto" class="mb-4 w-full h-56 object-contain" />
+                      <h5 class="text-lg font-bold text-gray-900">Dalmaprost</h5>
+                      <p class="text-sm text-gray-600 text-left mb-2">D-Cloprostenol, La prostaglandina 100% activa</p>
+                      <p class="text-xs text-gray-500 uppercase font-medium mt-2">Especies</p>
+                      <div class="flex space-x-2 mt-1 mb-4">
+                        <!-- Aquí puedes poner íconos de especies en SVG o imágenes -->
+                        <span>🐄</span><span>🐐</span><span>🐑</span><span>🐕</span><span>🐈</span><span>🐖</span>
+                      </div>
+                      <a href="#" class="mt-auto inline-flex items-center px-4 py-2 text-sm font-medium text-gray-900 bg-yellow-400 rounded-lg hover:bg-yellow-500 focus:ring-4 focus:outline-none focus:ring-yellow-300">
+                        📄 Ver ficha técnica
+                      </a>
+                  </div>
+                </div>
+                
+                  
+                 
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  <!-- Tarjeta de producto -->
+                  <div class="bg-white border border-gray-200 rounded-lg shadow p-5 flex flex-col items-start mb-4">
+                    <img src="https://placehold.co/260x224" alt="Producto" class="mb-4 w-full h-56 object-contain" />
+                    <h5 class="text-lg font-bold text-gray-900">Dalmaprost</h5>
+                    <p class="text-sm text-gray-600 text-left mb-2">D-Cloprostenol, La prostaglandina 100% activa</p>
+                    <p class="text-xs text-gray-500 uppercase font-medium mt-2">Especies</p>
+                    <div class="flex space-x-2 mt-1 mb-4">
+                      <!-- Aquí puedes poner íconos de especies en SVG o imágenes -->
+                      <span>🐄</span><span>🐐</span><span>🐑</span><span>🐕</span><span>🐈</span><span>🐖</span>
+                    </div>
+                    <a href="#" class="mt-auto inline-flex items-center px-4 py-2 text-sm font-medium text-gray-900 bg-yellow-400 rounded-lg hover:bg-yellow-500 focus:ring-4 focus:outline-none focus:ring-yellow-300">
+                      📄 Ver ficha técnica
+                    </a>
+                  </div>
+                
+                  <!-- Tarjeta de producto -->
+                  <div class="bg-white border border-gray-200 rounded-lg shadow p-5 flex flex-col items-start mb-4">
+                      <img src="https://placehold.co/260x224" alt="Producto" class="mb-4 w-full h-56 object-contain" />
+                      <h5 class="text-lg font-bold text-gray-900">Dalmaprost</h5>
+                      <p class="text-sm text-gray-600 text-left mb-2">D-Cloprostenol, La prostaglandina 100% activa</p>
+                      <p class="text-xs text-gray-500 uppercase font-medium mt-2">Especies</p>
+                      <div class="flex space-x-2 mt-1 mb-4">
+                        <!-- Aquí puedes poner íconos de especies en SVG o imágenes -->
+                        <span>🐄</span><span>🐐</span><span>🐑</span><span>🐕</span><span>🐈</span><span>🐖</span>
+                      </div>
+                      <a href="#" class="mt-auto inline-flex items-center px-4 py-2 text-sm font-medium text-gray-900 bg-yellow-400 rounded-lg hover:bg-yellow-500 focus:ring-4 focus:outline-none focus:ring-yellow-300">
+                        📄 Ver ficha técnica
+                      </a>
+                  </div>
+                
+                  <!-- Tarjeta de producto -->
+                  <div class="bg-white border border-gray-200 rounded-lg shadow p-5 flex flex-col items-start mb-4">
+                      <img src="https://placehold.co/260x224" alt="Producto" class="mb-4 w-full h-56 object-contain" />
+                      <h5 class="text-lg font-bold text-gray-900">Dalmaprost</h5>
+                      <p class="text-sm text-gray-600 text-left mb-2">D-Cloprostenol, La prostaglandina 100% activa</p>
+                      <p class="text-xs text-gray-500 uppercase font-medium mt-2">Especies</p>
+                      <div class="flex space-x-2 mt-1 mb-4">
+                        <!-- Aquí puedes poner íconos de especies en SVG o imágenes -->
+                        <span>🐄</span><span>🐐</span><span>🐑</span><span>🐕</span><span>🐈</span><span>🐖</span>
+                      </div>
+                      <a href="#" class="mt-auto inline-flex items-center px-4 py-2 text-sm font-medium text-gray-900 bg-yellow-400 rounded-lg hover:bg-yellow-500 focus:ring-4 focus:outline-none focus:ring-yellow-300">
+                        📄 Ver ficha técnica
+                      </a>
+                  </div>
+                </div>
+                
+                  
+            </div>
+        </div>
+    </div>
+</section>
+
+  </main>
+  
+  
+
+
+
+  <script src="https://front.fatroibericas.sg-host.com/_bundles/js/app.bundle.js" defer></script>
+</body>
+
+</html>

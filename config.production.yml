@@ -1,0 +1,3 @@
+baseURL: https://front.fatroibericas.sg-host.com/
+buildDrafts: false
+buildFuture: false

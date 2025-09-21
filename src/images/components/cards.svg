@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <g stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Marco tipo navegador -->
+    <rect x="80" y="70" width="480" height="220" rx="10"></rect>
+    <circle cx="110" cy="90" r="4"></circle>
+    <circle cx="126" cy="90" r="4"></circle>
+    <circle cx="142" cy="90" r="4"></circle>
+    <!-- Barra de título -->
+    <rect x="170" y="84" width="170" height="12" rx="6"></rect>
+    <!-- Grid de tarjetas -->
+    <!-- Fila 1 -->
+    <rect x="110" y="120" width="150" height="80" rx="10"></rect>
+    <rect x="245" y="120" width="150" height="80" rx="10"></rect>
+    <rect x="380" y="120" width="150" height="80" rx="10"></rect>
+    <!-- Fila 2 -->
+    <rect x="110" y="215" width="150" height="60" rx="10"></rect>
+    <rect x="245" y="215" width="150" height="60" rx="10"></rect>
+    <rect x="380" y="215" width="150" height="60" rx="10"></rect>
+    <!-- Líneas dentro de cada tarjeta (ejemplo genérico) -->
+    <!-- Tarjeta 1 -->
+    <rect x="122" y="132" width="56" height="36" rx="6"></rect>
+    <rect x="182" y="132" width="66" height="8" rx="4"></rect>
+    <rect x="182" y="146" width="58" height="8" rx="4"></rect>
+    <rect x="182" y="160" width="48" height="8" rx="4"></rect>
+    <!-- Tarjeta 2 -->
+    <rect x="257" y="132" width="56" height="36" rx="6"></rect>
+    <rect x="317" y="132" width="66" height="8" rx="4"></rect>
+    <rect x="317" y="146" width="58" height="8" rx="4"></rect>
+    <rect x="317" y="160" width="48" height="8" rx="4"></rect>
+    <!-- Tarjeta 3 -->
+    <rect x="392" y="132" width="56" height="36" rx="6"></rect>
+    <rect x="452" y="132" width="66" height="8" rx="4"></rect>
+    <rect x="452" y="146" width="58" height="8" rx="4"></rect>
+    <rect x="452" y="160" width="48" height="8" rx="4"></rect>
+    <!-- Tarjetas fila 2 (líneas simples) -->
+    <rect x="122" y="227" width="110" height="8" rx="4"></rect>
+    <rect x="122" y="241" width="92" rx="4" height="8"></rect>
+    <rect x="257" y="227" width="110" height="8" rx="4"></rect>
+    <rect x="257" y="241" width="92" rx="4" height="8"></rect>
+    <rect x="392" y="227" width="110" height="8" rx="4"></rect>
+    <rect x="392" y="241" width="92" rx="4" height="8"></rect>
+  </g>
+</svg>

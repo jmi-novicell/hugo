@@ -1,0 +1,27 @@
+{{/* Preload Roboto desde assets + fingerprint en prod */}}
+{{- $r := resources.Get "fonts/roboto/Roboto-Regular.woff2" -}}
+{{- $m := resources.Get "fonts/roboto/Roboto-Medium.woff2" -}}
+{{- $b := resources.Get "fonts/roboto/Roboto-Bold.woff2" -}}
+
+{{- if eq hugo.Environment "production" -}}
+  {{- $r = $r | fingerprint -}}
+  {{- $m = $m | fingerprint -}}
+  {{- $b = $b | fingerprint -}}
+{{- end -}}
+
+<link rel="preload" as="font" type="font/woff2" crossorigin href="{{ $r.RelPermalink }}">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="{{ $m.RelPermalink }}">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="{{ $b.RelPermalink }}">
+
+{{/* Tokens */}}
+{{- $tokens := resources.Get "css/tokens.css" | minify -}}
+{{- if eq hugo.Environment "production" -}}{{- $tokens = $tokens | fingerprint -}}{{- end -}}
+<link rel="stylesheet" href="{{ $tokens.RelPermalink }}">
+
+{{/* Fonts */}}
+{{- $fonts := resources.Get "css/fonts.css" | minify -}}
+{{- if eq hugo.Environment "production" -}}{{- $fonts = $fonts | fingerprint -}}{{- end -}}
+<link rel="stylesheet" href="{{ $fonts.RelPermalink }}">
+
+{{/* App.css generado por Webpack */}}
+<link rel="stylesheet" href="{{ "/_bundles/css/app.css" | relURL }}">

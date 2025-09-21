@@ -1,0 +1,22 @@
+{{ if ( eq .Page.Params.navbar "old") }}
+   {{ partial "navbar-old.html" . }}
+{{ end }}
+
+{{ if ( eq .Page.Params.navbar "default") }}
+   {{ with site.GetPage "components/preheader" }}
+      {{ .Content }}
+   {{ end }}
+   {{ partial "navbar-default.html" . }}
+{{ end }}
+
+{{ if or (eq .Page.Params.navbar "old") (eq .Page.Params.navbar "default") }}
+  {{ $drawer := .Page.Params.drawer | default "none" }}
+
+  {{ if or (eq $drawer "pages") (eq $drawer "both") }}
+    {{ partial "drawer-navigation.html" . }}
+  {{ end }}
+
+  {{ if or (eq $drawer "components") (eq $drawer "both") }}
+    {{ partial "drawer-ui-components.html" . }}
+  {{ end }}
+{{ end }}
